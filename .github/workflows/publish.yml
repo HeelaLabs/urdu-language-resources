@@ -1,0 +1,52 @@
+name: Daily catalog
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: catalog
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: HeelaLabs/language-resource-engine
+          ref: 48129e934bf4b3e47ad8a47462194930f8cda0ca
+          path: engine
+          persist-credentials: false
+      - run: python3 -m unittest -v
+        working-directory: engine
+      - name: Discover and validate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 engine/engine.py urdu
+      - name: Publish catalog to main
+        run: |
+          git add public/resources.json public/index.html
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh urdu resource catalog"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
+        with:
+          path: public
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
