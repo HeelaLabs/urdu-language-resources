@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Urdu resources · Heela Labs</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:1140px;margin:auto;padding:24px 5%;font:17px/1.55 system-ui;color:#102a43;background:#faf9f5}
+nav,form{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav{border-bottom:1px solid #ced8d5;padding-bottom:20px}
+a{color:#086956;text-underline-offset:4px;font-weight:600}
+h1{font:normal clamp(36px,6vw,76px)/1.1 Georgia,serif;margin:52px 0 12px;letter-spacing:-.04em}
+p{max-width:67ch}
+input,select{background:white;border:1px solid #78938e;border-radius:5px;padding:12px;font:inherit;min-width:0;max-width:100%;color:inherit}
+input{flex:1 1 260px}
+form{margin-top:30px}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+article{padding:18px;border-top:3px solid #102a43;background:white;overflow-wrap:anywhere}
+small{display:block;color:#395065;font-size:14px}
+article a{display:block;margin:12px 0}
+</style>
+<nav><a href="https://heelalabs.github.io/">Heela Labs</a>
+<a href="resources.json">Download JSON ↓</a></nav>
+<h1>Urdu resources</h1>
+<p>Find datasets, models, software and papers. Entries are selected automatically. Check the original source for language coverage, access and reuse rights.</p>
+<form role="search">
+<input type="search" aria-label="Search resources" placeholder="Search by title, source or license" dir="auto">
+<select aria-label="Resource type"><option value="">All types</option><option>dataset</option><option>model</option><option>software</option><option>paper</option></select>
+</form>
+<p role="status">Loading catalog…</p><main></main>
+<script>
+const statusLine=document.querySelector('[role=status]'), main=document.querySelector('main');
+const input=document.querySelector('input'), type=document.querySelector('select');
+document.querySelector('form').onsubmit=e=>e.preventDefault();
+function node(tag,text){
+ const el=document.createElement(tag);
+ el.textContent=text;
+ return el;
+}
+fetch('resources.json').then(response=>response.json()).then(({resources})=>{
+ function render(){
+  const rows=resources.filter(r=>(!type.value||type.value===r.type)&&
+    [r.title,r.url,r.license].join(' ').toLowerCase().includes(input.value.trim().toLowerCase()));
+  statusLine.textContent=rows.length+' of '+resources.length+' results';
+  main.replaceChildren();
+  for(const r of rows){
+   const card=node('article',''), title=node('a',r.title);
+   title.href=r.url;
+   title.dir='auto';
+   card.append(node('small',r.type.toUpperCase()+' · '+(r.date||'Date unknown')),title,
+    node('small',new URL(r.url).hostname+' · '+(r.license||'License unspecified')),node('small',r.evidence));
+   main.append(card);
+  }
+ }
+ input.oninput=type.onchange=render;
+ render();
+}).catch(()=>statusLine.textContent='Catalog unavailable. Try the JSON download above.');
+</script></html>
