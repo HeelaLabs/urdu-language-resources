@@ -2,7 +2,7 @@
 
 [Browse and search](https://heelalabs.github.io/urdu-language-resources/) · [Download JSON](public/resources.json) · [Daily runs](https://github.com/HeelaLabs/urdu-language-resources/actions/workflows/publish.yml)
 
-A Heela Labs catalog of Urdu datasets, models, software and research. Automated discovery is scheduled daily at 04:17 UTC. The [shared engine](https://github.com/HeelaLabs/language-resource-engine/tree/48129e934bf4b3e47ad8a47462194930f8cda0ca) checks language evidence and deduplicates source URLs. GitHub Actions publishes passing entries directly.
+A Heela Labs catalog of Urdu datasets, models, software and research. Automated discovery is scheduled daily at 04:17 UTC. The [shared engine](https://github.com/HeelaLabs/language-resource-engine/tree/da9de69b328aace361979d5dc5c6e94e6a955b44) checks language evidence and deduplicates source URLs. GitHub Actions publishes passing entries directly.
 
 ## How to use the catalog
 

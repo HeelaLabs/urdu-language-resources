@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: HeelaLabs/language-resource-engine
-          ref: 48129e934bf4b3e47ad8a47462194930f8cda0ca
+          ref: da9de69b328aace361979d5dc5c6e94e6a955b44
           path: engine
           persist-credentials: false
       - run: python3 -m unittest -v
