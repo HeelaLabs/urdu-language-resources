@@ -17,14 +17,24 @@ main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1
 article{padding:18px;border-top:3px solid #102a43;background:white;overflow-wrap:anywhere}
 small{display:block;color:#395065;font-size:14px}
 article a{display:block;margin:12px 0}
+details{margin-top:14px;border-top:1px solid #ced8d5;padding-top:10px;font-size:15px}
+summary{cursor:pointer;color:#086956;font-weight:600}
+details p{margin:7px 0}
+button{background:#102a43;color:white;font:inherit;padding:12px 18px;border:0;border-radius:5px;cursor:pointer}
+form{justify-content:flex-start}
+@media(max-width:600px){select{flex:1 1 42%}}
 </style>
 <nav><a href="https://heelalabs.github.io/">Heela Labs</a>
 <a href="resources.json">Download JSON ↓</a></nav>
 <h1>Urdu resources</h1>
 <p>Find datasets, models, software and papers. Entries are selected automatically. Check the original source for language coverage, access and reuse rights.</p>
 <form role="search">
-<input type="search" aria-label="Search resources" placeholder="Search by title, source or license" dir="auto">
+<input type="search" aria-label="Search resources" placeholder="Search by title, author, task, script or license" dir="auto">
 <select aria-label="Resource type"><option value="">All types</option><option>dataset</option><option>model</option><option>software</option><option>paper</option></select>
+<select id="task" aria-label="Task"><option value="">All tasks</option></select>
+<select id="license" aria-label="License"><option value="">All licenses</option><option value="known">License listed</option><option value="unknown">Unspecified</option></select>
+<select id="year" aria-label="Year"><option value="">All years</option></select>
+<button type="reset">Reset</button>
 </form>
 <p role="status">Loading catalog…</p><main></main>
 <script>
@@ -37,9 +47,17 @@ function node(tag,text){
  return el;
 }
 fetch('resources.json').then(response=>response.json()).then(({resources})=>{
+ const task=document.querySelector('#task'), license=document.querySelector('#license'), year=document.querySelector('#year');
+ const yearOf=r=>r.date?.slice(0,4)||'Undated';
+ for(const value of [...new Set(resources.flatMap(r=>r.tasks||[]))].sort()) task.add(new Option(value,value));
+ for(const value of [...new Set(resources.map(yearOf))].sort().reverse()) year.add(new Option(value,value));
  function render(){
+  const terms=input.value.toLowerCase().trim().split(/\s+/);
   const rows=resources.filter(r=>(!type.value||type.value===r.type)&&
-    [r.title,r.url,r.license].join(' ').toLowerCase().includes(input.value.trim().toLowerCase()));
+    (!task.value||r.tasks?.includes(task.value))&&
+    (!license.value||Boolean(r.license)===(license.value==='known'))&&
+    (!year.value||yearOf(r)===year.value)&&
+    terms.every(t=>[r.title,r.url,r.license,r.tasks,r.scripts,...Object.values(r.metadata||{})].join(' ').toLowerCase().includes(t)));
   statusLine.textContent=rows.length+' of '+resources.length+' results';
   main.replaceChildren();
   for(const r of rows){
@@ -48,10 +66,24 @@ fetch('resources.json').then(response=>response.json()).then(({resources})=>{
    title.dir='auto';
    card.append(node('small',r.type.toUpperCase()+' · '+(r.date||'Date unknown')),title,
     node('small',new URL(r.url).hostname+' · '+(r.license||'License unspecified')),node('small',r.evidence));
+   const m=r.metadata||{};
+   const highlights=[...(r.tasks||[]),...(r.scripts||[]),m.examples?m.examples.toLocaleString("en")+" examples":null,
+    m.venue||m.owner].filter(Boolean);
+   if(highlights.length)card.append(node('small',highlights.join(' · ')));
+   const details=node('details','');
+   details.append(node('summary','Source details'));
+   for(const [label,value] of Object.entries({...m,notes:r.quality_flags})){
+    if(!value||!String(value))continue;
+    const line=node('p','');
+    line.append(node('strong',label.replaceAll('_',' ')+': '),document.createTextNode(Array.isArray(value)?value.join(', '):String(value)));
+    details.append(line);
+   }
+   card.append(details);
    main.append(card);
   }
  }
- input.oninput=type.onchange=render;
+ document.querySelector('form').oninput=render;
+ document.querySelector('form').onreset=()=>setTimeout(render,0);
  render();
 }).catch(()=>statusLine.textContent='Catalog unavailable. Try the JSON download above.');
 </script></html>

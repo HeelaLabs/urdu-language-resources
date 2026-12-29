@@ -1,1942 +1,6438 @@
 {
   "language": "urdu",
-  "count": 242,
+  "count": 239,
+  "coverage": {
+    "license": 130,
+    "date": 237,
+    "tasks": 132,
+    "scripts": 36,
+    "publisher_metadata": 239,
+    "matching_paper_titles": 0
+  },
   "resources": [
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Azam Beg",
+          "S. K. Hasnain"
+        ],
+        "doi": "10.1007/978-3-540-89853-5_14",
+        "venue": "Communications in Computer and Information Science",
+        "publisher": "Springer Berlin Heidelberg",
+        "publication_type": "book-chapter"
+      },
       "title": "A Speech Recognition System for Urdu Language",
       "url": "https://doi.org/10.1007/978-3-540-89853-5_14",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2008",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Mirza Baber Baig",
+          "Taoshen S. Li"
+        ],
+        "doi": "10.1007/978-981-13-6052-7_32",
+        "venue": "Communications in Computer and Information Science",
+        "publisher": "Springer Singapore",
+        "publication_type": "book-chapter"
+      },
       "title": "Parallel String Matching for Urdu Language Text",
       "url": "https://doi.org/10.1007/978-981-13-6052-7_32",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2019",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Romila Aziz",
+          "Muhammad Waqas Anwar"
+        ],
+        "doi": "10.1007/978-981-15-5232-8_40",
+        "venue": "Communications in Computer and Information Science",
+        "publisher": "Springer Singapore",
+        "publication_type": "book-chapter"
+      },
       "title": "Urdu Spell Checker: A Scarce Resource Language",
       "url": "https://doi.org/10.1007/978-981-15-5232-8_40",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2020",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Mohammad Khalid Pandit",
+          "Azra Nazir"
+        ],
+        "doi": "10.1007/978-981-33-4604-8_35",
+        "venue": "Algorithms for Intelligent Systems",
+        "publisher": "Springer Singapore",
+        "publication_type": "book-chapter"
+      },
       "title": "Urdu QA: Question Answering System for Urdu Language",
       "url": "https://doi.org/10.1007/978-981-33-4604-8_35",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2021",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Ali Daud",
+          "Wahab Khan",
+          "Dunren Che"
+        ],
+        "doi": "10.1007/s10462-016-9482-x",
+        "venue": "Artificial Intelligence Review",
+        "publisher": "Springer Science and Business Media LLC",
+        "publication_type": "journal-article"
+      },
       "title": "Urdu language processing: a survey",
       "url": "https://doi.org/10.1007/s10462-016-9482-x",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2016-06-02",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Abdul Jabbar",
+          "Sajid Iqbal",
+          "Muhammad Usman Ghani Khan",
+          "Shafiq Hussain"
+        ],
+        "doi": "10.1007/s10462-016-9527-1",
+        "venue": "Artificial Intelligence Review",
+        "publisher": "Springer Science and Business Media LLC",
+        "publication_type": "journal-article"
+      },
       "title": "A survey on Urdu and Urdu like language stemmers and stemming techniques",
       "url": "https://doi.org/10.1007/s10462-016-9527-1",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2016-11-28",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Samreen Kazi",
+          "Shakeel Khoja"
+        ],
+        "doi": "10.1016/j.csl.2025.101797",
+        "venue": "Computer Speech & Language",
+        "publisher": "Elsevier BV",
+        "publication_type": "journal-article"
+      },
       "title": "Towards building Urdu language document retrieval framework",
       "url": "https://doi.org/10.1016/j.csl.2025.101797",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-01",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Ali Nawaz",
+          "Maheen Bakhtyar",
+          "Junaid Baber",
+          "Ihsan Ullah",
+          "Waheed Noor",
+          "Abdul Basit"
+        ],
+        "doi": "10.1016/j.ipm.2020.102383",
+        "venue": "Information Processing & Management",
+        "publisher": "Elsevier BV",
+        "publication_type": "journal-article"
+      },
       "title": "Extractive Text Summarization Models for Urdu Language",
       "url": "https://doi.org/10.1016/j.ipm.2020.102383",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2020-11",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
-      "title": "RETRACTED: Effects of using Urdu dictionary as a teaching tool for teaching Urdu in Urdu language class room",
-      "url": "https://doi.org/10.1016/j.sbspro.2010.03.629",
-      "type": "paper",
-      "evidence": "Language in title and relevant topic Urdu",
-      "date": "2010",
-      "license": null
-    },
-    {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "T. Grahame Bailey"
+        ],
+        "doi": "10.1017/s0035869x00070702",
+        "venue": "Journal of the Royal Asiatic Society of Great Britain & Ireland",
+        "publisher": "Cambridge University Press (CUP)",
+        "publication_type": "journal-article"
+      },
       "title": "Urdu: the Name and the Language",
       "url": "https://doi.org/10.1017/s0035869x00070702",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "1930-04",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Jawad Shafi",
+          "Hafiz Rizwan Iqbal",
+          "Rao Muhammad Adeel Nawab",
+          "Paul Rayson"
+        ],
+        "doi": "10.1017/s1351324921000425",
+        "venue": "Natural Language Engineering",
+        "publisher": "Cambridge University Press (CUP)",
+        "publication_type": "journal-article"
+      },
       "title": "UNLT: Urdu Natural Language Toolkit",
       "url": "https://doi.org/10.1017/s1351324921000425",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2022-01-19",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Muhammad Pervez Akhter",
+          "Zheng Jiangbin",
+          "Irfan Raza Naqvi",
+          "Mohammed Abdelmajeed",
+          "Muhammad Tariq Sadiq"
+        ],
+        "doi": "10.1109/access.2020.2994950",
+        "venue": "IEEE Access",
+        "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+        "publication_type": "journal-article"
+      },
       "title": "Automatic Detection of Offensive Language for Urdu and Roman Urdu",
       "url": "https://doi.org/10.1109/access.2020.2994950",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2020",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Muhammad Kamran Malik",
+          "Aasim Ali",
+          "Shahid Siddiq"
+        ],
+        "doi": "10.1109/ialp.2010.67",
+        "venue": "2010 International Conference on Asian Language Processing",
+        "publisher": "IEEE",
+        "publication_type": "proceedings-article"
+      },
       "title": "Behavior of Word 'kaa' in Urdu Language",
       "url": "https://doi.org/10.1109/ialp.2010.67",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2010-12",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Zarmeen Nasim",
+          "Shaukat Abidi",
+          "Sajjad Haider"
+        ],
+        "doi": "10.1109/icetst49965.2020.9080721",
+        "venue": "2020 International Conference on Emerging Trends in Smart Technologies (ICETST)",
+        "publisher": "IEEE",
+        "publication_type": "proceedings-article"
+      },
       "title": "Modeling POS Tagging for the Urdu Language",
       "url": "https://doi.org/10.1109/icetst49965.2020.9080721",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2020-03",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Asma Naseer",
+          "Tanzeela Shakeel",
+          "Kinza Arshad",
+          "Zeenia Ather"
+        ],
+        "doi": "10.1109/icic53490.2021.9693048",
+        "venue": "2021 International Conference on Innovative Computing (ICIC)",
+        "publisher": "IEEE",
+        "publication_type": "proceedings-article"
+      },
       "title": "Analysis of Corpus Development for Urdu Language",
       "url": "https://doi.org/10.1109/icic53490.2021.9693048",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2021-11-09",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Waqas Anwar",
+          "Xuan Wang",
+          "Xiao-long Wang"
+        ],
+        "doi": "10.1109/icmlc.2006.259164",
+        "venue": "2006 International Conference on Machine Learning and Cybernetics",
+        "publisher": "IEEE",
+        "publication_type": "proceedings-article"
+      },
       "title": "A Survey of Automatic Urdu Language Processing",
       "url": "https://doi.org/10.1109/icmlc.2006.259164",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2006",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "H. Kabir"
+        ],
+        "doi": "10.1109/inmic.2002.1310165",
+        "venue": "International Multi Topic Conference, 2002. Abstracts. INMIC 2002.",
+        "publisher": "IEEE",
+        "publication_type": "proceedings-article"
+      },
       "title": "Natural language processing for Urdu TTS system",
       "url": "https://doi.org/10.1109/inmic.2002.1310165",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2002",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech synthesis"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Zia Ul Rehman",
+          "Imran Sarwar Bajwa"
+        ],
+        "doi": "10.1109/intech.2016.7845095",
+        "venue": "2016 Sixth International Conference on Innovative Computing Technology (INTECH)",
+        "publisher": "IEEE",
+        "publication_type": "proceedings-article"
+      },
       "title": "Lexicon-based sentiment analysis for Urdu language",
       "url": "https://doi.org/10.1109/intech.2016.7845095",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2016-08",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Sentiment analysis",
+        "Lexicography"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Nuzhat Khan",
+          "Muhammad Paend Bakht",
+          "Muhammad Junaid Khan",
+          "Abdul Samad"
+        ],
+        "doi": "10.1109/macs48846.2019.9024791",
+        "venue": "2019 13th International Conference on Mathematics, Actuarial Science, Computer Science and Statistics (MACS)",
+        "publisher": "IEEE",
+        "publication_type": "proceedings-article"
+      },
       "title": "Complex Network of Urdu Language",
       "url": "https://doi.org/10.1109/macs48846.2019.9024791",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2019-12",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
-      "title": "Improvising Language Conversation – Hindi &amp; Urdu",
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Sanskriti Agarwal",
+          "Livingstone Arthur Raj M",
+          "S. Dutta"
+        ],
+        "doi": "10.1109/sceecs64059.2025.10940991",
+        "venue": "2025 IEEE International Students' Conference on Electrical, Electronics and Computer Science (SCEECS)",
+        "publisher": "IEEE",
+        "publication_type": "proceedings-article"
+      },
+      "title": "Improvising Language Conversation – Hindi & Urdu",
       "url": "https://doi.org/10.1109/sceecs64059.2025.10940991",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2025-01-18",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "M. Kashif Shaikh",
+          "H.H. Ali Khowaja",
+          "M. Ahmed Khan"
+        ],
+        "doi": "10.1109/scones.2004.1564775",
+        "venue": "Student Conference On Engineering, Sciences and Technology",
+        "publisher": "IEEE",
+        "publication_type": "proceedings-article"
+      },
       "title": "Urdu Text Translation with Natural Language Processing",
       "url": "https://doi.org/10.1109/scones.2004.1564775",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": null,
-      "license": null
+      "license": null,
+      "tasks": [
+        "Translation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing",
+        "date missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Maninder Maan",
+          "Kabir Kapur",
+          "Arun Singh Pundir"
+        ],
+        "doi": "10.1109/tencon61640.2024.10902731",
+        "venue": "TENCON 2024 - 2024 IEEE Region 10 Conference (TENCON)",
+        "publisher": "IEEE",
+        "publication_type": "proceedings-article"
+      },
       "title": "SigAuthUrdu: Signature Verification for Urdu Language",
       "url": "https://doi.org/10.1109/tencon61640.2024.10902731",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2024-12-01",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "H. U. Weitbrecht Station."
+        ],
+        "doi": "10.1111/j.1478-1913.1929.tb02407.x",
+        "venue": "The Muslim World",
+        "publisher": "Wiley",
+        "publication_type": "journal-article"
+      },
       "title": "THE URDU LANGUAGE AND THE URDU BIBLE.1",
       "url": "https://doi.org/10.1111/j.1478-1913.1929.tb02407.x",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "1929-07",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Mehreen Alam",
+          "Sibt Ul Hussain"
+        ],
+        "doi": "10.1145/3464424",
+        "venue": "ACM Transactions on Asian and Low-Resource Language Information Processing",
+        "publisher": "Association for Computing Machinery (ACM)",
+        "publication_type": "journal-article"
+      },
       "title": "Roman-Urdu-Parl: Roman-Urdu and Urdu Parallel Corpus for Urdu Language Understanding",
       "url": "https://doi.org/10.1145/3464424",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2022-01-18",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "J. Malik"
+        ],
+        "doi": "10.1163/ej.9789004168596.i-520.86",
+        "venue": "Islam in South Asia",
+        "publisher": "BRILL",
+        "publication_type": "book-chapter"
+      },
       "title": "Excursus The Language Issue—Urdu",
       "url": "https://doi.org/10.1163/ej.9789004168596.i-520.86",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2008-01-01",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Maaz Amjad",
+          "Noman Ashraf",
+          "Grigori Sidorov",
+          "Alisa Zhila",
+          "Liliana Chanona-Hernandez",
+          "Alexander Gelbukh"
+        ],
+        "doi": "10.12700/aph.19.10.2022.10.9",
+        "venue": "Acta Polytechnica Hungarica",
+        "publisher": "Obuda University",
+        "publication_type": "journal-article"
+      },
       "title": "Automatic Abusive Language Detection in Urdu Tweets",
       "url": "https://doi.org/10.12700/aph.19.10.2022.10.9",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2022",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Arslan Ali",
+          "Asad Habib",
+          "Jawad Ashraf",
+          "Muhammad Javed"
+        ],
+        "doi": "10.14569/ijacsa.2017.080413",
+        "venue": "International Journal of Advanced Computer Science and Applications",
+        "publisher": "The Science and Information Organization",
+        "publication_type": "journal-article"
+      },
       "title": "A Review on Urdu Language Parsing",
       "url": "https://doi.org/10.14569/ijacsa.2017.080413",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2017",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Muhammad Farooq",
+          "Muhammad Asif Habib",
+          "Jabeen Sultana",
+          "Muhammad Umar Aftab"
+        ],
+        "doi": "10.14569/ijacsa.2026.0170577",
+        "venue": "International Journal of Advanced Computer Science and Applications",
+        "publisher": "The Science and Information Organization",
+        "publication_type": "journal-article"
+      },
       "title": "Urdu-ClimateGPT: Adapting LLM for Climate Data in Urdu Language",
       "url": "https://doi.org/10.14569/ijacsa.2026.0170577",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Language modeling"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Hans R. Dua"
+        ],
+        "doi": "10.1515/9783110888140.381",
+        "venue": "Pluricentric Languages",
+        "publisher": "DE GRUYTER",
+        "publication_type": "book-chapter"
+      },
       "title": "Hindi-Urdu as a pluricentric Language",
       "url": "https://doi.org/10.1515/9783110888140.381",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "1991-12-31",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "doi": "10.1515/9783112208687-014",
+        "venue": "Sir Sayyid Ahmad Khan and the Muslim Cause in British India",
+        "publisher": "De Gruyter",
+        "publication_type": "book-chapter"
+      },
       "title": "I. The Urdu-Hindi Language Controversy",
       "url": "https://doi.org/10.1515/9783112208687-014",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2010-12-31",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Muhammad Farmal Khan",
+          "Mousumi Akter"
+        ],
+        "doi": "10.18653/2026.findings-emnlp.1181",
+        "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+        "publisher": "Association for Computational Linguistics",
+        "publication_type": "proceedings-article"
+      },
       "title": "Evaluating Large Language Models on Urdu Idioms",
       "url": "https://doi.org/10.18653/2026.findings-emnlp.1181",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Language modeling"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Sharfa Maryam",
+          "Hasnain Abbasi",
+          "Shahid Munir Shah"
+        ],
+        "doi": "10.2139/ssrn.7015518",
+        "publisher": "Elsevier BV",
+        "publication_type": "posted-content"
+      },
       "title": "Sign Speaks -Urdu Sign Language Recognition System",
       "url": "https://doi.org/10.2139/ssrn.7015518",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "David J. Matthews"
+        ],
+        "doi": "10.2307/3518034",
+        "venue": "Social Scientist",
+        "publisher": "JSTOR",
+        "publication_type": "journal-article"
+      },
       "title": "Urdu Language and Education in India",
       "url": "https://doi.org/10.2307/3518034",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2003-05",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Kahkashan Qaisar",
+          "Dr. Danish Nadim"
+        ],
+        "doi": "10.25215/1401.324",
+        "venue": "International Journal of Indian Psychology",
+        "publisher": "Redshine Publication",
+        "publication_type": "journal-article"
+      },
       "title": "Teaching of Urdu Language: Challenges and Opportunities",
       "url": "https://doi.org/10.25215/1401.324",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-03-31",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Muhammad Naeem Ul Hassan",
+          "Dept. of Computer Science, Kunming University of Science and Technology, Xishan, China"
+        ],
+        "doi": "10.26438/ijsrcse/v6i5.3640",
+        "venue": "International Journal of Scientific Research in Computer Science and Engineering",
+        "publisher": "ISROSET: International Scientific Research Organization for Science, Engineering and Technology",
+        "publication_type": "journal-article"
+      },
       "title": "Urdu Language Translation using LESSA",
       "url": "https://doi.org/10.26438/ijsrcse/v6i5.3640",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2018-10-31",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Translation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "National Cancer Institute"
+        ],
+        "doi": "10.32388/gxk2ul",
+        "venue": "Definitions",
+        "publisher": "Qeios",
+        "publication_type": "reference-entry"
+      },
       "title": "Urdu Language",
       "url": "https://doi.org/10.32388/gxk2ul",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2020-02-02",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Sajadul Hassan Kumhar",
+          "Syed Immamul Ansarullah",
+          "Akber Abid Gardezi",
+          "Shafiq Ahmad",
+          "Abdelaty Edrees Sayed",
+          "Muhammad Shafiq"
+        ],
+        "doi": "10.32604/cmc.2023.032290",
+        "venue": "Computers, Materials & Continua",
+        "publisher": "Tech Science Press",
+        "publication_type": "journal-article"
+      },
       "title": "Translation of English Language into Urdu Language Using LSTM Model",
       "url": "https://doi.org/10.32604/cmc.2023.032290",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2023",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Translation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Ihsan Ullah Khan",
+          "Aurangzeb Khan",
+          "Wahab Khan",
+          "Mazliham Mohd Su’ud",
+          "Muhammad Mansoor Alam",
+          "Fazli Subhan",
+          "Muhammad Zubair Asghar"
+        ],
+        "doi": "10.3390/computers11010003",
+        "venue": "Computers",
+        "publisher": "MDPI AG",
+        "publication_type": "journal-article"
+      },
       "title": "A Review of Urdu Sentiment Analysis with Multilingual Perspective: A Case of Urdu and Roman Urdu Language",
       "url": "https://doi.org/10.3390/computers11010003",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2021-12-27",
-      "license": null
+      "license": "CC-BY-4.0",
+      "tasks": [
+        "Sentiment analysis"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Muhammad Waseem"
+        ],
+        "doi": "10.35484/pssr.2020(4-iii)46",
+        "venue": "Pakistan Social Sciences Review",
+        "publisher": "Orients Social Research Consultancy",
+        "publication_type": "journal-article"
+      },
       "title": "Anglicization of Urdu Language: A Lexico Grammatical Analysis of Urdu Advertisements",
       "url": "https://doi.org/10.35484/pssr.2020%284-iii%2946",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2020-09-15",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Faiza Mushtaq",
+          "Sumaira Hashmi",
+          "Fasiha Maryam"
+        ],
+        "doi": "10.36755/ijll.v2i1.7",
+        "venue": "Inception - Journal of Languages and Literature",
+        "publisher": "Department of Islamic Studies, Riphah International University",
+        "publication_type": "journal-article"
+      },
       "title": "OBSOLETE WORDS IN URDU LANGUAGE",
       "url": "https://doi.org/10.36755/ijll.v2i1.7",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2022-06-24",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Arian Hopf"
+        ],
+        "doi": "10.4324/9781003279921-4",
+        "venue": "Language Ideologies and the Vernacular in Colonial and Postcolonial South Asia",
+        "publisher": "Routledge India",
+        "publication_type": "book-chapter"
+      },
       "title": "Urdu Language Ideologies and Pakistani Identity",
       "url": "https://doi.org/10.4324/9781003279921-4",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2023-08-17",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Nile Green"
+        ],
+        "doi": "10.4324/9781003763734-20",
+        "venue": "Language and Migration Vol I",
+        "publisher": "Routledge",
+        "publication_type": "book-chapter"
+      },
       "title": "Urdu as an African Language",
       "url": "https://doi.org/10.4324/9781003763734-20",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-01-05",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Shobna Nijhawan"
+        ],
+        "doi": "10.4324/9781315727974-28",
+        "venue": "The Routledge Handbook of Heritage Language Education",
+        "publisher": "Routledge",
+        "publication_type": "book-chapter"
+      },
       "title": "The Hindi-Urdu Heritage Language Stream",
       "url": "https://doi.org/10.4324/9781315727974-28",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2017-03-03",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "doi": "10.47205/makhz.2022(3-ii)14",
+        "venue": "Makhz",
+        "publisher": "Orients Social Research Consultancy",
+        "publication_type": "journal-article"
+      },
       "title": "Urdu Language, From Evolution to Innovation",
       "url": "https://doi.org/10.47205/makhz.2022%283-ii%2914",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2022-06-30",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Dr khizra Tabassam",
+          "Dr Qadeer Anjum"
+        ],
+        "doi": "10.54692/nooretahqeeq.2024.08032244",
+        "venue": "Noor e Tahqeeq",
+        "publisher": "Lahore Garrison University",
+        "publication_type": "journal-article"
+      },
       "title": "Linguistic discussions of Urdu Language",
       "url": "https://doi.org/10.54692/nooretahqeeq.2024.08032244",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2024-09-30",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Linguistics"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Fouzia Khan",
+          "Shanaz Baloch",
+          "Mahwish Khan"
+        ],
+        "doi": "10.5539/ijel.v8n5p20",
+        "venue": "International Journal of English Linguistics",
+        "publisher": "Canadian Center of Science and Education",
+        "publication_type": "journal-article"
+      },
       "title": "Parametric Adjustments by Children Acquiring Urdu Language",
       "url": "https://doi.org/10.5539/ijel.v8n5p20",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2018-05-05",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Dr. Jan Nisar Moin"
+        ],
+        "doi": "10.58760/dareechaetahqeeq.v2i3.23",
+        "venue": "Dareecha-e-Tahqeeq",
+        "publisher": "Urdu Language and Literature Research",
+        "publication_type": "journal-article"
+      },
       "title": "A Research Review of Urdu Language",
       "url": "https://doi.org/10.58760/dareechaetahqeeq.v2i3.23",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2022-03-21",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Hafiz M. Dilmeer",
+          "Dr. Aftab Akram"
+        ],
+        "doi": "10.63878/jalt1998",
+        "venue": "Journal of Applied Linguistics and TESOL (JALT)",
+        "publisher": "Noble Institute for New Generation",
+        "publication_type": "journal-article"
+      },
       "title": "URDU LANGUAGE VARIATION: A DIACHRONIC STUDY OF URDU DRAMAS",
       "url": "https://doi.org/10.63878/jalt1998",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-03-31",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "doi": "10.7717/peerj-cs.1004/fig-5",
+        "publisher": "PeerJ",
+        "publication_type": "component"
+      },
       "title": "Figure 5: Spacing issues in Urdu language.",
       "url": "https://doi.org/10.7717/peerj-cs.1004/fig-5",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": null,
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing",
+        "date missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Crossref",
+        "authors": [
+          "Nazish Asad",
+          "M. Younus Javed",
+          "Usman Qamar"
+        ],
+        "doi": "10.7763/ijcce.2012.v1.9",
+        "venue": "International Journal of Computer and Communication Engineering",
+        "publisher": "IACSIT Press",
+        "publication_type": "journal-article"
+      },
       "title": "Association Rules Mining for Urdu Language",
       "url": "https://doi.org/10.7763/ijcce.2012.v1.9",
       "type": "paper",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2012",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "akahamzee",
+        "programming_language": "HTML",
+        "updated": "2026-12-28"
+      },
       "title": "ML-Project-Roman-Urdu-Hate-Speech",
       "url": "https://github.com/akahamzee/ML-Project-Roman-Urdu-Hate-Speech",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-11-13",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "alikhanloodhe",
+        "description": "Bilingual Urdu–English assistant built from Qwen2.5-0.5B: 8k-token Urdu tokenizer extension, continual pre-training with 25% English replay, and ChatML instruction tuning. Includes evaluation (bits per byte, LLM-as-a-Judge), ablations and a Gradio demo.",
+        "programming_language": "Python",
+        "topics": [
+          "continual-pretraining",
+          "gradio",
+          "instruction-tuning",
+          "llm",
+          "qwen2",
+          "urdu"
+        ],
+        "updated": "2026-12-29"
+      },
       "title": "Qwen-urdu-bilingual",
       "url": "https://github.com/alikhanloodhe/Qwen-urdu-bilingual",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-23",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "AlyanTheCodingLegend",
+        "description": "CS 417 project: adapting Qwen2.5-0.5B into a bilingual Urdu–English assistant with continual pre-training, SFT, and ablations.",
+        "programming_language": "HTML",
+        "updated": "2026-12-27"
+      },
       "title": "urdu-english-llm-project",
       "url": "https://github.com/AlyanTheCodingLegend/urdu-english-llm-project",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-22",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Language modeling"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "arshahliani",
+        "description": "Bilingual Urdu–English instruction-following assistant built on Qwen2.5-0.5B using continual pre-training, supervised fine-tuning (LoRA/QLoRA) and evaluation.",
+        "programming_language": "Python",
+        "updated": "2026-12-27"
+      },
       "title": "urdu-english-compact-llm",
       "url": "https://github.com/arshahliani/urdu-english-compact-llm",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-05",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "tasks": [
+        "Language modeling"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "ayesha07688-dev",
+        "programming_language": "Python",
+        "topics": [
+          "chatbot"
+        ],
+        "updated": "2026-12-27"
+      },
       "title": "urdu-chatbot",
       "url": "https://github.com/ayesha07688-dev/urdu-chatbot",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-27",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
-      "title": "urdu-voice-96-website",
-      "url": "https://github.com/beast-mode-96/urdu-voice-96-website",
-      "type": "software",
-      "evidence": "Language in title and relevant topic Urdu",
-      "date": "2026-12-22",
-      "license": null
-    },
-    {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "callmeahsanzafar",
+        "description": "Urdu Handwriting OCR: Urdu OCR preprocessing and CRNN (CTC) model",
+        "updated": "2026-12-28"
+      },
       "title": "urdu-handwriting-ocr",
       "url": "https://github.com/callmeahsanzafar/urdu-handwriting-ocr",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-28",
-      "license": null
+      "license": null,
+      "tasks": [
+        "OCR"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "callmeahsanzafar",
+        "description": "Urdu LLM Fine-tuning: LoRA fine-tuning pipeline for a small open LLM on Urdu instruction data",
+        "updated": "2026-12-27"
+      },
       "title": "urdu-llm-finetune",
       "url": "https://github.com/callmeahsanzafar/urdu-llm-finetune",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-27",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Language modeling"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "callmeahsanzafar",
+        "description": "Urdu Sign Language: gesture demo and 38-letter Urdu sign chart",
+        "updated": "2026-12-27"
+      },
       "title": "urdu-sign-language",
       "url": "https://github.com/callmeahsanzafar/urdu-sign-language",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-27",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "callmeahsanzafar",
+        "description": "Urdu Speech Translator: speech-to-speech Urdu-English pipeline",
+        "updated": "2026-12-28"
+      },
       "title": "urdu-speech-translator",
       "url": "https://github.com/callmeahsanzafar/urdu-speech-translator",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-28",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Translation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "Ch-Daniyal-Akhtar",
+        "description": "Zabaan bilingual Urdu-English Streamlit workspace",
+        "programming_language": "Jupyter Notebook",
+        "updated": "2026-12-28"
+      },
       "title": "urdu-english-llm",
       "url": "https://github.com/Ch-Daniyal-Akhtar/urdu-english-llm",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-28",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "tasks": [
+        "Language modeling"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "DaniyalCreates",
+        "description": "MSc Dissertation — Sentiment Analysis of Roman Urdu Social Media Text using XLM-RoBERTa and Bi-LSTM",
+        "programming_language": "Jupyter Notebook",
+        "updated": "2026-12-28"
+      },
       "title": "Roman-Urdu-sentiment-analysis",
       "url": "https://github.com/DaniyalCreates/Roman-Urdu-sentiment-analysis",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-06-04",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Sentiment analysis"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "Danyal-Shah-tech",
+        "description": "Teesra reads product reviews in Roman Urdu and English and says what buyers complain about. NLP engine written from scratch in Python, live web app, and first results on how stable it is when the spelling changes.",
+        "programming_language": "TypeScript",
+        "topics": [
+          "code-mixing",
+          "explainable-ai",
+          "nlp",
+          "roman-urdu",
+          "sentiment-analysis"
+        ],
+        "updated": "2026-12-28"
+      },
       "title": "roman-urdu-reliability",
       "url": "https://github.com/Danyal-Shah-tech/roman-urdu-reliability",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-02",
-      "license": "MIT"
+      "license": "MIT",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "danyala014-ops",
+        "description": "Offline Urdu + English medical speech recognition on CPU: fine-tuned Meta Omnilingual ASR 300M (int8 ONNX)",
+        "programming_language": "Python",
+        "updated": "2026-12-27"
+      },
       "title": "urdu-medical-asr",
       "url": "https://github.com/danyala014-ops/urdu-medical-asr",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-10-11",
-      "license": "MIT"
+      "license": "MIT",
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "dextar47",
+        "programming_language": "Kotlin",
+        "updated": "2026-12-28"
+      },
       "title": "Urdu-Voice-AI-keyboard",
       "url": "https://github.com/dextar47/Urdu-Voice-AI-keyboard",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-28",
-      "license": "GPL-3.0"
+      "license": "GPL-3.0",
+      "tasks": [
+        "Writing systems"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "Faseeh06",
+        "description": "Bilingual Urdu-English compact LM: Qwen2.5-0.5B continual pre-training + instruction tuning (semester project)",
+        "programming_language": "Python",
+        "updated": "2026-12-28"
+      },
       "title": "urdu-english-llm",
       "url": "https://github.com/Faseeh06/urdu-english-llm",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-23",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Language modeling"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "H0NEYP0T-466",
+        "description": "🧠 URDU-OCR-CNN – an AI-powered handwritten Urdu recognition system (Urdu Alphabets + Urdu Digits) built using a custom Convolutional Neural Network (CNN). Supports 🖼️ image upload and ✏️ live canvas input, provides ⚡ real-time predictions with 📊 confidence scores, achieves 🎯 95%+ accuracy, and includes tools for model ",
+        "programming_language": "Python",
+        "topics": [
+          "computer-vision",
+          "confidence-score",
+          "convolutional-neural-networks",
+          "customcnn",
+          "deep-learning",
+          "fastapi",
+          "handwritten-digit-recognition",
+          "image-processing",
+          "model-metrics",
+          "multilabel-classification"
+        ],
+        "updated": "2026-12-28"
+      },
       "title": "URDU-OCR-CNN",
       "url": "https://github.com/H0NEYP0T-466/URDU-OCR-CNN",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2025-11-28",
-      "license": "MIT"
+      "license": "MIT",
+      "tasks": [
+        "OCR"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "hammadihsan132-cyber",
+        "programming_language": "Python",
+        "updated": "2026-12-28"
+      },
       "title": "Roman-Urdu-Sentiment-Classifier",
       "url": "https://github.com/hammadihsan132-cyber/Roman-Urdu-Sentiment-Classifier",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-28",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Sentiment analysis",
+        "Text classification"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "hamzasikhani094-del",
+        "description": "Urdu Sentiment Analysis using Machine Learning and Python",
+        "programming_language": "Jupyter Notebook",
+        "updated": "2026-12-29"
+      },
+      "title": "Urdu_Sentiment_Analysis_AI",
+      "url": "https://github.com/hamzasikhani094-del/Urdu_Sentiment_Analysis_AI",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Urdu",
+      "date": "2026-12-20",
+      "license": null,
+      "tasks": [
+        "Sentiment analysis"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
+    },
+    {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "Hasan-Waqar",
+        "description": "English to Urdu machine translation: mBART-50 fine-tuned on 22k sentence pairs with Hugging Face, validation BLEU 57.2",
+        "programming_language": "Jupyter Notebook",
+        "topics": [
+          "huggingface",
+          "machine-translation",
+          "mbart",
+          "nlp",
+          "transformers",
+          "urdu"
+        ],
+        "updated": "2026-12-28"
+      },
       "title": "english-urdu-translation",
       "url": "https://github.com/Hasan-Waqar/english-urdu-translation",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-28",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Translation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
-      "title": "urdu-transcription-portfolio",
-      "url": "https://github.com/Ijazullahsafi/urdu-transcription-portfolio",
-      "type": "software",
-      "evidence": "Language in title and relevant topic Urdu",
-      "date": "2026-12-27",
-      "license": null
-    },
-    {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "M-Saad-Hussain-Khattak",
+        "description": "Bilingual Urdu-English compact LM: Qwen2.5-0.5B continual pre-training + instruction tuning (CS417 project)",
+        "programming_language": "HTML",
+        "updated": "2026-12-28"
+      },
       "title": "urdu-english-qwen-llm",
       "url": "https://github.com/M-Saad-Hussain-Khattak/urdu-english-qwen-llm",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-26",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Language modeling"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "mohid-mughal",
+        "description": "Iqrah Urdu TTS is a research driven text to speech project with a Next.js frontend. It lets users compare two Urdu Text to Speech (Urdu TTS) models, one trained on 17k samples and another on 120k phoneme based data. We also highlight a training mistake and shares practical insights to help others avoid similar issues.",
+        "programming_language": "TypeScript",
+        "updated": "2026-12-27"
+      },
       "title": "iqrah-urdu-tts",
       "url": "https://github.com/mohid-mughal/iqrah-urdu-tts",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-04-18",
-      "license": "GPL-3.0"
+      "license": "GPL-3.0",
+      "tasks": [
+        "Speech synthesis"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "github.com"
     },
     {
-      "title": "horror-story-script-urdu-mujahid-bhai",
-      "url": "https://github.com/mujahidbaba824-alt/horror-story-script-urdu-mujahid-bhai",
-      "type": "software",
-      "evidence": "Language in title and relevant topic Urdu",
-      "date": "2026-12-28",
-      "license": null
-    },
-    {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "qasimali000",
+        "description": "This repository contains all the data along with code used in this project",
+        "programming_language": "HTML",
+        "updated": "2026-12-28"
+      },
       "title": "Building-a-Speech-Recognition-System-using-KALDI-and-NLP-for-Urdu-Language",
       "url": "https://github.com/qasimali000/Building-a-Speech-Recognition-System-using-KALDI-and-NLP-for-Urdu-Language",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2023-04-10",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "qmmughal",
+        "description": "Open Urdu NLP Suite: ~62M words of clean datasets (Lexicon, Literature, Dec 2026 Wikipedia), 48K Urdu BPE tokenizer, 151-author & etymology zero-pickle models, pip text cleaner, eval harness, and live Space.",
+        "programming_language": "Python",
+        "topics": [
+          "bpe",
+          "datasets",
+          "huggingface",
+          "machine-learning",
+          "nlp",
+          "south-asian-languages",
+          "text-classification",
+          "tokenizer",
+          "urdu",
+          "urdu-literature"
+        ],
+        "updated": "2026-12-27"
+      },
       "title": "urdu-open-nlp",
       "url": "https://github.com/qmmughal/urdu-open-nlp",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-25",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "reeham4411",
+        "programming_language": "Python",
+        "updated": "2026-12-28"
+      },
       "title": "Urdu-BPE-Tokenizer",
       "url": "https://github.com/reeham4411/Urdu-BPE-Tokenizer",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-10-11",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Tokenization"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "sadiamunir123",
+        "programming_language": "Jupyter Notebook",
+        "updated": "2026-12-28"
+      },
       "title": "Roman-urdu-sentiment",
       "url": "https://github.com/sadiamunir123/Roman-urdu-sentiment",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-27",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Sentiment analysis"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "samanashfaq05",
+        "updated": "2026-12-28"
+      },
       "title": "Urdu-Document-OCR-UTRNet",
       "url": "https://github.com/samanashfaq05/Urdu-Document-OCR-UTRNet",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-28",
-      "license": null
+      "license": null,
+      "tasks": [
+        "OCR"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "Sameer-Khan100",
+        "updated": "2026-12-29"
+      },
       "title": "urdu-english-voice-study",
       "url": "https://github.com/Sameer-Khan100/urdu-english-voice-study",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-29",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "swatiXO",
+        "description": "QLoRA fine-tuning of Llama 3.1 8B for Urdu quizzes, with dataset checks and format evaluation",
+        "programming_language": "Python",
+        "topics": [
+          "fine-tuning",
+          "llama",
+          "llm",
+          "qlora",
+          "urdu"
+        ],
+        "updated": "2026-12-29"
+      },
+      "title": "urdu-quiz-lora",
+      "url": "https://github.com/swatiXO/urdu-quiz-lora",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Urdu",
+      "date": "2026-12-29",
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
+    },
+    {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "tahirbaba",
+        "updated": "2026-12-27"
+      },
       "title": "Quran-Translation-into-English-Urdu",
       "url": "https://github.com/tahirbaba/Quran-Translation-into-English-Urdu",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-27",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Translation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "umair-hassan2",
+        "description": "Large-Scale Urdu Image-Caption Dataset with Multimodal Quality Estimation",
+        "programming_language": "Jupyter Notebook",
+        "topics": [
+          "clip",
+          "dataset",
+          "image-captioning",
+          "multimodal-ai",
+          "natual-language-processing",
+          "qwen3",
+          "seamlessm4t",
+          "vision-transformer"
+        ],
+        "updated": "2026-12-28"
+      },
       "title": "COCO-Urdu",
       "url": "https://github.com/umair-hassan2/COCO-Urdu",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2025-09-09",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "wizz-ctrl",
+        "programming_language": "Python",
+        "updated": "2026-12-27"
+      },
       "title": "English-Urdu-Chatbot",
       "url": "https://github.com/wizz-ctrl/English-Urdu-Chatbot",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-27",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "yasinULLAH",
+        "description": "A bilingual Urdu-English sentence-level corpus of Islamic fiqh: 221,900 entries from 620 classical and contemporary Urdu fiqh books (Qamoos-ul-Fiqah, Fatawa Darul Uloom Deoband, Aap Kay Masail...), each linked to its source PDF page. Free for the ummah under CC-BY 4.0.",
+        "programming_language": "Python",
+        "topics": [
+          "bilingual",
+          "corpus",
+          "dataset",
+          "deoband",
+          "english",
+          "fatawa",
+          "fiqh",
+          "islam",
+          "islamic",
+          "islamic-books"
+        ],
+        "updated": "2026-12-29"
+      },
       "title": "urdu-english-fiqh-corpus",
       "url": "https://github.com/yasinULLAH/urdu-english-fiqh-corpus",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-25",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "GitHub",
+        "owner": "zeeofficial01",
+        "description": "English-to-Urdu Neural Machine Translation using Seq2Seq LSTM with Bahdanau Attention",
+        "programming_language": "Python",
+        "updated": "2026-12-29"
+      },
       "title": "English-Urdu-Seq2Seq",
       "url": "https://github.com/zeeofficial01/English-Urdu-Seq2Seq",
       "type": "software",
       "evidence": "Language in title and relevant topic Urdu",
       "date": "2026-12-29",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "12Danish",
+        "updated": "2026-12-28",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-english-cpt-sft",
       "url": "https://huggingface.co/12Danish/qwen2.5-0.5b-urdu-english-cpt-sft",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-28",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "AhmedIbrahim491",
+        "updated": "2026-12-23",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt",
       "url": "https://huggingface.co/AhmedIbrahim491/qwen2.5-0.5b-urdu-cpt",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-23",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "AhmedIbrahim491",
+        "updated": "2026-12-26",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-en-chat",
       "url": "https://huggingface.co/AhmedIbrahim491/qwen2.5-0.5b-urdu-en-chat",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-23",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "AhmedIbrahim491",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-en-chat-direct-v2",
       "url": "https://huggingface.co/AhmedIbrahim491/qwen2.5-0.5b-urdu-en-chat-direct-v2",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "AhmedIbrahim491",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "AhmedIbrahim491/qwen2.5-0.5b-urdu-cpt",
+          "finetune:AhmedIbrahim491/qwen2.5-0.5b-urdu-cpt"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-en-chat-v2",
       "url": "https://huggingface.co/AhmedIbrahim491/qwen2.5-0.5b-urdu-en-chat-v2",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "ahsanriaz8000",
+        "updated": "2026-12-27",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-en-cpt-sft",
       "url": "https://huggingface.co/ahsanriaz8000/qwen2.5-0.5b-urdu-en-cpt-sft",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "akhtargharsheen",
+        "updated": "2026-12-24",
+        "pipeline": "automatic-speech-recognition",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen3-ASR-1.7B",
+          "quantized:Qwen/Qwen3-ASR-1.7B"
+        ]
+      },
       "title": "roman-urdu-asr-qwen3-1.7b",
       "url": "https://huggingface.co/akhtargharsheen/roman-urdu-asr-qwen3-1.7b",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-20",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "akhtargharsheen",
+        "updated": "2026-12-24",
+        "pipeline": "automatic-speech-recognition",
+        "library": "transformers",
+        "base_models": [
+          "adapter:openai/whisper-large-v3-turbo",
+          "openai/whisper-large-v3-turbo"
+        ]
+      },
       "title": "roman-urdu-asr-whisper-turbo",
       "url": "https://huggingface.co/akhtargharsheen/roman-urdu-asr-whisper-turbo",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-21",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "alikhanlodhi",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-bilingual",
       "url": "https://huggingface.co/alikhanlodhi/qwen2.5-0.5b-urdu-bilingual",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "cc-by-nc-sa-4.0"
+      "license": "cc-by-nc-sa-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "alikhanlodhi",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt",
       "url": "https://huggingface.co/alikhanlodhi/qwen2.5-0.5b-urdu-cpt",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "cc-by-nc-sa-4.0"
+      "license": "cc-by-nc-sa-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "alikhanlodhi",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-sft-only",
       "url": "https://huggingface.co/alikhanlodhi/qwen2.5-0.5b-urdu-sft-only",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "cc-by-nc-sa-4.0"
+      "license": "cc-by-nc-sa-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "alyanmemon",
+        "updated": "2026-12-27",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-en",
       "url": "https://huggingface.co/alyanmemon/qwen2.5-0.5b-urdu-en",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-21",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "asjad2401",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt-sft",
       "url": "https://huggingface.co/asjad2401/qwen2.5-0.5b-urdu-cpt-sft",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "asmaimran",
+        "updated": "2026-12-22",
+        "library": "peft",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt-lora",
       "url": "https://huggingface.co/asmaimran/qwen2.5-0.5b-urdu-cpt-lora",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-22",
-      "license": "cc-by-nc-sa-4.0"
+      "license": "cc-by-nc-sa-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "asmaimran",
+        "updated": "2026-12-25",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-english-cpt-sft",
       "url": "https://huggingface.co/asmaimran/qwen2.5-0.5b-urdu-english-cpt-sft",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-20",
-      "license": "cc-by-nc-sa-4.0"
+      "license": "cc-by-nc-sa-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "asmaimran",
+        "updated": "2026-12-25",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-english-direct-sft",
       "url": "https://huggingface.co/asmaimran/qwen2.5-0.5b-urdu-english-direct-sft",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-21",
-      "license": "cc-by-nc-sa-4.0"
+      "license": "cc-by-nc-sa-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "bilalrana351",
+        "updated": "2026-12-22",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-english-enhanced",
       "url": "https://huggingface.co/bilalrana351/qwen2.5-0.5b-urdu-english-enhanced",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-22",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "bilalrana351",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-english-urdu-first",
       "url": "https://huggingface.co/bilalrana351/qwen2.5-0.5b-urdu-english-urdu-first",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "cc-by-nc-sa-4.0"
+      "license": "cc-by-nc-sa-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "bowserrx",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-english",
       "url": "https://huggingface.co/bowserrx/qwen2.5-0.5b-urdu-english",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "bowserrx",
+        "updated": "2026-12-27",
+        "library": "peft",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-english-lora",
       "url": "https://huggingface.co/bowserrx/qwen2.5-0.5b-urdu-english-lora",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "CaptainAlpha04",
+        "updated": "2026-12-26",
+        "pipeline": "text-generation",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "quantized:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-chat",
       "url": "https://huggingface.co/CaptainAlpha04/qwen2.5-0.5b-urdu-chat",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-23",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "CaptainAlpha04",
+        "updated": "2026-12-24",
+        "pipeline": "text-generation",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt",
       "url": "https://huggingface.co/CaptainAlpha04/qwen2.5-0.5b-urdu-cpt",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-23",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "cosmichackerx",
+        "updated": "2026-12-28",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "quantized:unsloth/Qwen3-4B-Instruct-2507-bnb-4bit",
+          "unsloth/Qwen3-4B-Instruct-2507-bnb-4bit"
+        ]
+      },
       "title": "qwen3-4b-roman-urdu",
       "url": "https://huggingface.co/cosmichackerx/qwen3-4b-roman-urdu",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "8miles088",
+        "updated": "2026-10-11",
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "text-classification"
+        ]
+      },
       "title": "synthetic-urdu-poetry-dataset",
       "url": "https://huggingface.co/datasets/8miles088/synthetic-urdu-poetry-dataset",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-10-11",
-      "license": "mit"
+      "license": "mit",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "abdullah090809",
+        "updated": "2026-12-07"
+      },
       "title": "whisper-urdu-cs-addon",
       "url": "https://huggingface.co/datasets/abdullah090809/whisper-urdu-cs-addon",
       "type": "dataset",
       "evidence": "Language and task Urdu",
       "date": "2026-12-07",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "abdullah090809",
+        "updated": "2026-12-11"
+      },
       "title": "whisper-urdu-open-addon-v2",
       "url": "https://huggingface.co/datasets/abdullah090809/whisper-urdu-open-addon-v2",
       "type": "dataset",
       "evidence": "Language and task Urdu",
       "date": "2026-12-11",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "abdullah090809",
+        "updated": "2026-12-15"
+      },
       "title": "whisper-urdu-open-addon-v4",
       "url": "https://huggingface.co/datasets/abdullah090809/whisper-urdu-open-addon-v4",
       "type": "dataset",
       "evidence": "Language and task Urdu",
       "date": "2026-12-15",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "abdullah090809",
+        "updated": "2026-11-30"
+      },
       "title": "whisper-urdu-v3c-cache",
       "url": "https://huggingface.co/datasets/abdullah090809/whisper-urdu-v3c-cache",
       "type": "dataset",
       "evidence": "Language and task Urdu",
       "date": "2026-11-30",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Abdullah17",
+        "updated": "2026-09-30",
+        "size_ranges": [
+          "10K<n<100K"
+        ],
+        "tasks": [
+          "translation"
+        ],
+        "examples": 90926
+      },
       "title": "Urdu_English",
       "url": "https://huggingface.co/datasets/Abdullah17/Urdu_English",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-09-30",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "abdullaharoon",
+        "updated": "2026-09-30",
+        "formats": [
+          "csv"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "100K<n<1M"
+        ],
+        "tasks": [
+          "text-classification"
+        ]
+      },
       "title": "Urdu-Multi-Domain-Benchmark",
       "url": "https://huggingface.co/datasets/abdullaharoon/Urdu-Multi-Domain-Benchmark",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-08-29",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "abdullahnaeem1234",
+        "updated": "2026-12-21",
+        "formats": [
+          "audiofolder"
+        ],
+        "modalities": [
+          "audio",
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "automatic-speech-recognition"
+        ]
+      },
       "title": "urdu-numbers-dates-names-asr",
       "url": "https://huggingface.co/datasets/abdullahnaeem1234/urdu-numbers-dates-names-asr",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-16",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "abdulrauf5121",
+        "updated": "2026-11-04",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "text-generation",
+          "translation"
+        ]
+      },
       "title": "urdu-english-parallel",
       "url": "https://huggingface.co/datasets/abdulrauf5121/urdu-english-parallel",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-11-04",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "ahmadrrrtx",
+        "updated": "2026-11-14",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "text-classification",
+          "text-generation"
+        ]
+      },
       "title": "scriptshield-urdu-roman",
       "url": "https://huggingface.co/datasets/ahmadrrrtx/scriptshield-urdu-roman",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-11-13",
-      "license": "cc-by-nc-4.0"
+      "license": "cc-by-nc-4.0",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "aliJafar",
+        "updated": "2026-12-20",
+        "formats": [
+          "audiofolder"
+        ],
+        "modalities": [
+          "audio",
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "text-to-speech"
+        ]
+      },
       "title": "urdu-tts-domain-eval-audio",
       "url": "https://huggingface.co/datasets/aliJafar/urdu-tts-domain-eval-audio",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-08",
-      "license": "cc-by-nc-4.0"
+      "license": "cc-by-nc-4.0",
+      "tasks": [
+        "Speech synthesis"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "awaisjatoi678",
+        "updated": "2026-10-09",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "text-generation"
+        ]
+      },
       "title": "roman-urdu-technical-eval",
       "url": "https://huggingface.co/datasets/awaisjatoi678/roman-urdu-technical-eval",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-10-09",
-      "license": "mit"
+      "license": "mit",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Azizkhan22",
+        "updated": "2026-12-13",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "audio",
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "automatic-speech-recognition"
+        ]
+      },
       "title": "roman-urdu-cs-asr",
       "url": "https://huggingface.co/datasets/Azizkhan22/roman-urdu-cs-asr",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-13",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Cauchemardevie",
+        "updated": "2026-10-09",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "10M<n<100M"
+        ]
+      },
       "title": "umaq-urdu-corpus",
       "url": "https://huggingface.co/datasets/Cauchemardevie/umaq-urdu-corpus",
       "type": "dataset",
       "evidence": "Language and task Urdu",
       "date": "2026-10-09",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "cosmichackerx",
+        "updated": "2026-12-28",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "text-generation",
+          "translation"
+        ]
+      },
       "title": "roman-urdu-instruct-5k",
       "url": "https://huggingface.co/datasets/cosmichackerx/roman-urdu-instruct-5k",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Daniyal643",
+        "updated": "2026-11-30",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "10M<n<100M"
+        ]
+      },
       "title": "open-urdu-datasets",
       "url": "https://huggingface.co/datasets/Daniyal643/open-urdu-datasets",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-11-18",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "dronefreak",
+        "updated": "2026-12-23",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "image",
+          "text",
+          "video"
+        ],
+        "size_ranges": [
+          "10K<n<100K"
+        ],
+        "tasks": [
+          "image-to-text"
+        ]
+      },
       "title": "NUST-UHWR-Urdu-Handwriting",
       "url": "https://huggingface.co/datasets/dronefreak/NUST-UHWR-Urdu-Handwriting",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-23",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [
+        "OCR"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "EmanAslam221522",
+        "updated": "2026-10-05",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ]
+      },
       "title": "roman-urdu-safety-parity",
       "url": "https://huggingface.co/datasets/EmanAslam221522/roman-urdu-safety-parity",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-10-05",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "fareedmughal",
+        "updated": "2026-10-18",
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "text-generation"
+        ]
+      },
       "title": "frontier-models-urdu-evaluation",
       "url": "https://huggingface.co/datasets/fareedmughal/frontier-models-urdu-evaluation",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-10-18",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "ffatty",
+        "updated": "2026-12-20",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "text",
+          "timeseries"
+        ],
+        "size_ranges": [
+          "100K<n<1M"
+        ],
+        "tasks": [
+          "text-generation"
+        ]
+      },
       "title": "plaintext-wikipedia-full-urdu",
       "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-urdu",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-10-14",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "humair025",
+        "updated": "2025-11-17",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "100K<n<1M"
+        ],
+        "tasks": [
+          "text-classification",
+          "text-generation"
+        ],
+        "examples": 119778
+      },
       "title": "urdu_finepdfs",
       "url": "https://huggingface.co/datasets/humair025/urdu_finepdfs",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2025-09-25",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "imtiyaz517",
+        "updated": "2026-10-04",
+        "formats": [
+          "audiofolder"
+        ],
+        "modalities": [
+          "audio"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ]
+      },
       "title": "aisha-urdu-voice-clips",
       "url": "https://huggingface.co/datasets/imtiyaz517/aisha-urdu-voice-clips",
       "type": "dataset",
       "evidence": "Language and task Urdu",
       "date": "2026-10-02",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "junaid008",
+        "updated": "2026-12-09",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "10K<n<100K"
+        ],
+        "tasks": [
+          "text-classification"
+        ]
+      },
       "title": "pak_roman_urdu_hate_speech",
       "url": "https://huggingface.co/datasets/junaid008/pak_roman_urdu_hate_speech",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-09",
-      "license": "mit"
+      "license": "mit",
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "junaid008",
+        "updated": "2026-12-09",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "10K<n<100K"
+        ],
+        "tasks": [
+          "text-classification"
+        ]
+      },
       "title": "pak_roman_urdu_sentiment",
       "url": "https://huggingface.co/datasets/junaid008/pak_roman_urdu_sentiment",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-09",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [
+        "Sentiment analysis"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "junaid008",
+        "updated": "2026-12-09",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "audio",
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "tabular-classification"
+        ]
+      },
       "title": "pak_urdu_voice",
       "url": "https://huggingface.co/datasets/junaid008/pak_urdu_voice",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-09",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "LaibaRiaz56",
+        "updated": "2026-12-26"
+      },
       "title": "urdu-llm-workspace",
       "url": "https://huggingface.co/datasets/LaibaRiaz56/urdu-llm-workspace",
       "type": "dataset",
       "evidence": "Language and task Urdu",
       "date": "2026-12-26",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Language modeling"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Loudness-ai",
+        "updated": "2026-10-20",
+        "formats": [
+          "audiofolder"
+        ],
+        "modalities": [
+          "audio",
+          "image"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ]
+      },
       "title": "urdu-sukhan-asr-examples",
       "url": "https://huggingface.co/datasets/Loudness-ai/urdu-sukhan-asr-examples",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-10-20",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "mahwizzzz",
+        "updated": "2026-10-02",
+        "size_ranges": [
+          "10K<n<100K"
+        ],
+        "tasks": [
+          "reinforcement-learning",
+          "text-generation"
+        ],
+        "examples": 11225
+      },
       "title": "hh-rlhf-urdu",
       "url": "https://huggingface.co/datasets/mahwizzzz/hh-rlhf-urdu",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-04-15",
-      "license": "cc-by-nc-sa-4.0"
+      "license": "cc-by-nc-sa-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "mahwizzzz",
+        "updated": "2026-10-28",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "10K<n<100K"
+        ],
+        "tasks": [
+          "automatic-speech-recognition"
+        ]
+      },
       "title": "Urdu-Streaming-ASR-Data",
       "url": "https://huggingface.co/datasets/mahwizzzz/Urdu-Streaming-ASR-Data",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-10-28",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "masoodd",
+        "updated": "2026-12-09",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "question-answering",
+          "text-classification",
+          "text-generation",
+          "translation"
+        ]
+      },
       "title": "roman-urdu-bench",
       "url": "https://huggingface.co/datasets/masoodd/roman-urdu-bench",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-09",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "masoodd",
+        "updated": "2026-10-05",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "text-retrieval"
+        ]
+      },
       "title": "roman-urdu-retrieval-queries",
       "url": "https://huggingface.co/datasets/masoodd/roman-urdu-retrieval-queries",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-10-05",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Mateenkhan1122",
+        "updated": "2026-12-29",
+        "tasks": [
+          "text-generation"
+        ]
+      },
       "title": "alif-urdu-jsonl",
       "url": "https://huggingface.co/datasets/Mateenkhan1122/alif-urdu-jsonl",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "meetkai",
+        "updated": "2026-11-23",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "audio",
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "automatic-speech-recognition"
+        ]
+      },
       "title": "urdu-asr-eval",
       "url": "https://huggingface.co/datasets/meetkai/urdu-asr-eval",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-11-23",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "mgks",
+        "updated": "2026-12-11",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ]
+      },
       "title": "urdu-text-corpus-1.9M-cleaned",
       "url": "https://huggingface.co/datasets/mgks/urdu-text-corpus-1.9M-cleaned",
       "type": "dataset",
       "evidence": "Language and task Urdu",
       "date": "2026-12-03",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "MHkhan50",
+        "updated": "2026-12-24",
+        "formats": [
+          "csv"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "text-generation"
+        ]
+      },
       "title": "roman-urdu-clinic-tool-calls",
       "url": "https://huggingface.co/datasets/MHkhan50/roman-urdu-clinic-tool-calls",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-11-27",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "MHkhan50",
+        "updated": "2026-12-24",
+        "formats": [
+          "csv"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "summarization",
+          "text-generation"
+        ]
+      },
       "title": "roman-urdu-physio-soap-notes",
       "url": "https://huggingface.co/datasets/MHkhan50/roman-urdu-physio-soap-notes",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-11-27",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "MHkhan50",
+        "updated": "2026-12-24",
+        "formats": [
+          "csv"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "question-answering"
+        ]
+      },
       "title": "roman-urdu-react-clinic-qa",
       "url": "https://huggingface.co/datasets/MHkhan50/roman-urdu-react-clinic-qa",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-11-27",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "MHkhan50",
+        "updated": "2026-12-24",
+        "formats": [
+          "csv"
+        ],
+        "modalities": [
+          "audio",
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ]
+      },
       "title": "urdu-clinic-speech-wer",
       "url": "https://huggingface.co/datasets/MHkhan50/urdu-clinic-speech-wer",
       "type": "dataset",
       "evidence": "Language and task Urdu",
       "date": "2026-11-28",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "MImranDogar",
+        "updated": "2026-10-22",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "image",
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "image-to-text"
+        ]
+      },
       "title": "Urdu-Newspaper-Benchmark",
       "url": "https://huggingface.co/datasets/MImranDogar/Urdu-Newspaper-Benchmark",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-10-22",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "mishwani7",
+        "updated": "2026-11-27",
+        "formats": [
+          "csv"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "text-classification"
+        ]
+      },
       "title": "Urdu-Roman-Urdu-Mental-Health-Benchmark",
       "url": "https://huggingface.co/datasets/mishwani7/Urdu-Roman-Urdu-Mental-Health-Benchmark",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-11-27",
-      "license": "mit"
+      "license": "mit",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Momina-Muzafar",
+        "updated": "2026-10-02",
+        "formats": [
+          "csv"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "question-answering",
+          "text-generation"
+        ]
+      },
       "title": "urdu-english-llm-evaluation",
       "url": "https://huggingface.co/datasets/Momina-Muzafar/urdu-english-llm-evaluation",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-10-01",
-      "license": "mit"
+      "license": "mit",
+      "tasks": [
+        "Language modeling"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "nassimjp",
+        "updated": "2026-12-13",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "question-answering",
+          "text-generation"
+        ]
+      },
       "title": "Multi-Persona-Urdu-Jokes",
       "url": "https://huggingface.co/datasets/nassimjp/Multi-Persona-Urdu-Jokes",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-12",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "nassimjp",
+        "updated": "2026-11-23",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "1M<n<10M"
+        ],
+        "tasks": [
+          "question-answering",
+          "text-generation"
+        ]
+      },
       "title": "urdu-seeds",
       "url": "https://huggingface.co/datasets/nassimjp/urdu-seeds",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-11-23",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "nataqaliseo",
+        "updated": "2026-12-19",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ]
+      },
       "title": "local-search-english-roman-urdu",
       "url": "https://huggingface.co/datasets/nataqaliseo/local-search-english-roman-urdu",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-19",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "qmmughal",
+        "updated": "2026-12-26",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "text-classification",
+          "text-generation",
+          "translation"
+        ]
+      },
       "title": "ahmed-raza-khan-urdu-corpus",
       "url": "https://huggingface.co/datasets/qmmughal/ahmed-raza-khan-urdu-corpus",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-22",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "qmmughal",
+        "updated": "2026-12-28",
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "multiple-choice",
+          "summarization",
+          "text-classification",
+          "translation"
+        ]
+      },
       "title": "urdu-llm-leaderboard-results",
       "url": "https://huggingface.co/datasets/qmmughal/urdu-llm-leaderboard-results",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [
+        "Language modeling"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "qmmughal",
+        "updated": "2026-12-26",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "100K<n<1M"
+        ],
+        "tasks": [
+          "text-classification",
+          "text-generation",
+          "token-classification",
+          "translation"
+        ]
+      },
       "title": "urdu-open-lexicon",
       "url": "https://huggingface.co/datasets/qmmughal/urdu-open-lexicon",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-22",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [
+        "Lexicography"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "qmmughal",
+        "updated": "2026-12-26",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "10K<n<100K"
+        ],
+        "tasks": [
+          "text-classification",
+          "text-generation"
+        ]
+      },
       "title": "urdu-open-literature",
       "url": "https://huggingface.co/datasets/qmmughal/urdu-open-literature",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-22",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "qmmughal",
+        "updated": "2026-12-26",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "10K<n<100K"
+        ],
+        "tasks": [
+          "text-classification"
+        ]
+      },
       "title": "urdu-topic-wiki",
       "url": "https://huggingface.co/datasets/qmmughal/urdu-topic-wiki",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "qmmughal",
+        "updated": "2026-12-26",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "100K<n<1M"
+        ],
+        "tasks": [
+          "summarization",
+          "text-generation",
+          "text-retrieval"
+        ]
+      },
       "title": "urdu-wikipedia-2026-rag-sum",
       "url": "https://huggingface.co/datasets/qmmughal/urdu-wikipedia-2026-rag-sum",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-22",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "rehanabrar777",
+        "updated": "2026-11-26",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "text-generation"
+        ]
+      },
       "title": "roman-urdu-tailor-workorders",
       "url": "https://huggingface.co/datasets/rehanabrar777/roman-urdu-tailor-workorders",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-11-26",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "safiaa02",
+        "updated": "2026-10-22"
+      },
       "title": "urdu-meaning-preservation-eval",
       "url": "https://huggingface.co/datasets/safiaa02/urdu-meaning-preservation-eval",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-10-22",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "shammadahmed",
+        "updated": "2026-12-14",
+        "size_ranges": [
+          "100K<n<1M"
+        ]
+      },
       "title": "karachi-urdu",
       "url": "https://huggingface.co/datasets/shammadahmed/karachi-urdu",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-14",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "sohebkh13",
+        "updated": "2026-10-16",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "100K<n<1M"
+        ],
+        "tasks": [
+          "text-classification",
+          "text-generation"
+        ],
+        "examples": 111861
+      },
       "title": "Urdu-Instruct-News-Category-Classification",
       "url": "https://huggingface.co/datasets/sohebkh13/Urdu-Instruct-News-Category-Classification",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-10-16",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Speech-itu",
+        "updated": "2026-12-03",
+        "formats": [
+          "csv"
+        ],
+        "modalities": [
+          "audio",
+          "text"
+        ],
+        "size_ranges": [
+          "10K<n<100K"
+        ]
+      },
       "title": "urdu-synthetic-stuttering-speech",
       "url": "https://huggingface.co/datasets/Speech-itu/urdu-synthetic-stuttering-speech",
       "type": "dataset",
       "evidence": "Language and task Urdu",
       "date": "2026-11-23",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "SpeechDataAI",
+        "updated": "2026-12-24",
+        "modalities": [
+          "audio"
+        ],
+        "tasks": [
+          "automatic-speech-recognition",
+          "text-to-speech"
+        ]
+      },
       "title": "urdu-conversational-speech",
       "url": "https://huggingface.co/datasets/SpeechDataAI/urdu-conversational-speech",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-10-10",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Tajwer",
+        "updated": "2026-10-09",
+        "formats": [
+          "csv"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "text-classification",
+          "translation"
+        ]
+      },
       "title": "roman_urdu_negation_blindspot",
       "url": "https://huggingface.co/datasets/Tajwer/roman_urdu_negation_blindspot",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-09-23",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "umairhassan02",
+        "updated": "2026-12-28",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "100K<n<1M"
+        ],
+        "tasks": [
+          "image-to-text",
+          "text-to-image",
+          "translation"
+        ]
+      },
       "title": "coco-urdu",
       "url": "https://huggingface.co/datasets/umairhassan02/coco-urdu",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "umairhassan02",
+        "updated": "2026-10-03",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "text-generation"
+        ],
+        "examples": 36
+      },
       "title": "urdu-harm-prompts-safety-eval",
       "url": "https://huggingface.co/datasets/umairhassan02/urdu-harm-prompts-safety-eval",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-10-02",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "vettedlance",
+        "updated": "2026-10-16",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "image",
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "1K<n<10K"
+        ],
+        "tasks": [
+          "image-to-text"
+        ]
+      },
       "title": "urdu-nastaliq-1908-eval-sample",
       "url": "https://huggingface.co/datasets/vettedlance/urdu-nastaliq-1908-eval-sample",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-09-26",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "wbayg",
+        "updated": "2026-11-28",
+        "formats": [
+          "parquet"
+        ],
+        "modalities": [
+          "image",
+          "text"
+        ],
+        "size_ranges": [
+          "n<1K"
+        ],
+        "tasks": [
+          "image-to-text"
+        ]
+      },
       "title": "Urdu-Newspaper-Benchmark",
       "url": "https://huggingface.co/datasets/wbayg/Urdu-Newspaper-Benchmark",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-11-28",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Y0usaf22",
+        "updated": "2026-12-17",
+        "formats": [
+          "csv"
+        ],
+        "modalities": [
+          "tabular",
+          "text"
+        ],
+        "size_ranges": [
+          "10K<n<100K"
+        ]
+      },
       "title": "Common-voice-urdu-11",
       "url": "https://huggingface.co/datasets/Y0usaf22/Common-voice-urdu-11",
       "type": "dataset",
       "evidence": "Language and task Urdu",
       "date": "2026-12-17",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "zaltahir",
+        "updated": "2026-11-23",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "1M<n<10M"
+        ],
+        "tasks": [
+          "translation"
+        ]
+      },
       "title": "roman-urdu-parl-clean",
       "url": "https://huggingface.co/datasets/zaltahir/roman-urdu-parl-clean",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-11-19",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "zaltahir",
+        "updated": "2026-11-24",
+        "formats": [
+          "json"
+        ],
+        "modalities": [
+          "text"
+        ],
+        "size_ranges": [
+          "10K<n<100K"
+        ],
+        "tasks": [
+          "automatic-speech-recognition",
+          "translation"
+        ]
+      },
       "title": "urdu-speech-transcripts-roman",
       "url": "https://huggingface.co/datasets/zaltahir/urdu-speech-transcripts-roman",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-11-24",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Zeeshan-09",
+        "updated": "2026-12-16",
+        "modalities": [
+          "text"
+        ]
+      },
       "title": "roman-urdu-corpus",
       "url": "https://huggingface.co/datasets/Zeeshan-09/roman-urdu-corpus",
       "type": "dataset",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-16",
-      "license": "unknown"
+      "license": "unknown",
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "dawud-khan",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu",
       "url": "https://huggingface.co/dawud-khan/qwen2.5-0.5b-urdu",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Esha2006",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "urdu-qwen2.5-0.5b-instruct",
       "url": "https://huggingface.co/Esha2006/urdu-qwen2.5-0.5b-instruct",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "farahadeeba",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "peft",
+        "base_models": [
+          "Qwen/Qwen2.5-7B-Instruct",
+          "adapter:Qwen/Qwen2.5-7B-Instruct"
+        ]
+      },
       "title": "qwen2.5-7b-urdu-crime-classification-lora",
       "url": "https://huggingface.co/farahadeeba/qwen2.5-7b-urdu-crime-classification-lora",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text classification",
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "faseeh45345",
+        "updated": "2026-12-28",
+        "pipeline": "text-generation",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt-sft",
       "url": "https://huggingface.co/faseeh45345/qwen2.5-0.5b-urdu-cpt-sft",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-28",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Hami23",
+        "updated": "2026-12-23",
+        "pipeline": "image-text-to-text",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen3-VL-2B-Instruct",
+          "quantized:Qwen/Qwen3-VL-2B-Instruct"
+        ]
+      },
       "title": "waraq-urdu-ocr",
       "url": "https://huggingface.co/Hami23/waraq-urdu-ocr",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-23",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "OCR"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "hammad911",
+        "updated": "2026-12-22",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-final-v3",
       "url": "https://huggingface.co/hammad911/qwen2.5-0.5b-urdu-final-v3",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-21",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "hassan2aamir",
+        "updated": "2026-12-28",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-en-chat",
       "url": "https://huggingface.co/hassan2aamir/qwen2.5-0.5b-urdu-en-chat",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-24",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "hassan2aamir",
+        "updated": "2026-12-28",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-en-cpt-lora",
       "url": "https://huggingface.co/hassan2aamir/qwen2.5-0.5b-urdu-en-cpt-lora",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-24",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "hassan2aamir",
+        "updated": "2026-12-28",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-en-sft-lora",
       "url": "https://huggingface.co/hassan2aamir/qwen2.5-0.5b-urdu-en-sft-lora",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-24",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Helsinki-NLP",
+        "updated": "2026-12-28",
+        "pipeline": "translation",
+        "library": "transformers"
+      },
       "title": "opus-mt-en-ur",
       "url": "https://huggingface.co/Helsinki-NLP/opus-mt-en-ur",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2022-03-02",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Translation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Helsinki-NLP",
+        "updated": "2026-12-28",
+        "pipeline": "translation",
+        "library": "transformers"
+      },
       "title": "opus-mt-hi-ur",
       "url": "https://huggingface.co/Helsinki-NLP/opus-mt-hi-ur",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2022-03-02",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Translation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Helsinki-NLP",
+        "updated": "2026-12-28",
+        "pipeline": "translation",
+        "library": "transformers"
+      },
       "title": "opus-mt-ur-en",
       "url": "https://huggingface.co/Helsinki-NLP/opus-mt-ur-en",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2022-03-02",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Translation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
-      "title": "project_urd",
-      "url": "https://huggingface.co/ilessio-aiflowlab/project_urd",
-      "type": "model",
-      "evidence": "Publisher language tag urd",
-      "date": "2026-03-28",
-      "license": "apache-2.0"
-    },
-    {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "junaidalam1177",
+        "updated": "2026-12-28",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-bilingual-150",
       "url": "https://huggingface.co/junaidalam1177/qwen2.5-0.5b-urdu-bilingual-150",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-28",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "junaidalam1177",
+        "updated": "2026-12-28",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-chat-125",
       "url": "https://huggingface.co/junaidalam1177/qwen2.5-0.5b-urdu-chat-125",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-28",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "junaidalam1177",
+        "updated": "2026-12-28",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-conversation-225",
       "url": "https://huggingface.co/junaidalam1177/qwen2.5-0.5b-urdu-conversation-225",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-28",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "khizerinam",
+        "updated": "2026-12-22",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-english",
       "url": "https://huggingface.co/khizerinam/qwen2.5-0.5b-urdu-english",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-21",
-      "license": "cc-by-nc-4.0"
+      "license": "cc-by-nc-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "LaibaRiaz56",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-sft",
       "url": "https://huggingface.co/LaibaRiaz56/qwen2.5-0.5b-urdu-sft",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "cc-by-nc-sa-3.0"
+      "license": "cc-by-nc-sa-3.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "LaibaRiaz56",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-sft-no-cpt",
       "url": "https://huggingface.co/LaibaRiaz56/qwen2.5-0.5b-urdu-sft-no-cpt",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "cc-by-nc-sa-3.0"
+      "license": "cc-by-nc-sa-3.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "laraibs297",
+        "updated": "2026-12-22",
+        "pipeline": "text-classification",
+        "library": "transformers",
+        "base_models": [
+          "FacebookAI/xlm-roberta-base",
+          "quantized:FacebookAI/xlm-roberta-base"
+        ]
+      },
       "title": "roman-urdu-scam-detector",
       "url": "https://huggingface.co/laraibs297/roman-urdu-scam-detector",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-22",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "loay",
+        "updated": "2026-12-26",
+        "pipeline": "image-to-text",
+        "library": "onnxruntime"
+      },
       "title": "pg-ocr-urdu-large-v1",
       "url": "https://huggingface.co/loay/pg-ocr-urdu-large-v1",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "OCR"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "loay",
+        "updated": "2026-12-26",
+        "pipeline": "image-to-text",
+        "library": "onnxruntime"
+      },
       "title": "pg-ocr-urdu-v1",
       "url": "https://huggingface.co/loay/pg-ocr-urdu-v1",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "OCR"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "m-faizananwar",
+        "updated": "2026-12-24",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt",
       "url": "https://huggingface.co/m-faizananwar/qwen2.5-0.5b-urdu-cpt",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-24",
-      "license": "cc-by-nc-sa-4.0"
+      "license": "cc-by-nc-sa-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "m-faizananwar",
+        "updated": "2026-12-24",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "finetune:m-faizananwar/qwen2.5-0.5b-urdu-cpt",
+          "m-faizananwar/qwen2.5-0.5b-urdu-cpt"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-english-chat",
       "url": "https://huggingface.co/m-faizananwar/qwen2.5-0.5b-urdu-english-chat",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-24",
-      "license": "cc-by-nc-sa-4.0"
+      "license": "cc-by-nc-sa-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "m-faizananwar",
+        "updated": "2026-12-24",
+        "pipeline": "text-generation",
+        "library": "peft",
+        "base_models": [
+          "adapter:m-faizananwar/qwen2.5-0.5b-urdu-cpt",
+          "m-faizananwar/qwen2.5-0.5b-urdu-cpt"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-english-chat-lora",
       "url": "https://huggingface.co/m-faizananwar/qwen2.5-0.5b-urdu-english-chat-lora",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-24",
-      "license": "cc-by-nc-sa-4.0"
+      "license": "cc-by-nc-sa-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "m-faizananwar",
+        "updated": "2026-12-24",
+        "pipeline": "text-generation",
+        "library": "transformers.js",
+        "base_models": [
+          "m-faizananwar/qwen2.5-0.5b-urdu-english-chat",
+          "quantized:m-faizananwar/qwen2.5-0.5b-urdu-english-chat"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-english-chat-onnx",
       "url": "https://huggingface.co/m-faizananwar/qwen2.5-0.5b-urdu-english-chat-onnx",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-24",
-      "license": "cc-by-nc-sa-4.0"
+      "license": "cc-by-nc-sa-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "m-faizananwar",
+        "updated": "2026-12-28",
+        "pipeline": "text-generation",
+        "library": "transformers.js",
+        "base_models": [
+          "m-faizananwar/qwen2.5-0.5b-urdu-english-chat",
+          "quantized:m-faizananwar/qwen2.5-0.5b-urdu-english-chat"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-english-chat-v2-onnx",
       "url": "https://huggingface.co/m-faizananwar/qwen2.5-0.5b-urdu-english-chat-v2-onnx",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-28",
-      "license": "cc-by-nc-sa-4.0"
+      "license": "cc-by-nc-sa-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Mateenkhan1122",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation"
+      },
       "title": "alif-urdu-01-100m",
       "url": "https://huggingface.co/Mateenkhan1122/alif-urdu-01-100m",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Mateenkhan1122",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation"
+      },
       "title": "alif-urdu-02-100m",
       "url": "https://huggingface.co/Mateenkhan1122/alif-urdu-02-100m",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Mateenkhan1122",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation"
+      },
       "title": "alif-urdu-03-100m",
       "url": "https://huggingface.co/Mateenkhan1122/alif-urdu-03-100m",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Mateenkhan1122",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation"
+      },
       "title": "alif-urdu-04-100m",
       "url": "https://huggingface.co/Mateenkhan1122/alif-urdu-04-100m",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Mateenkhan1122",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation"
+      },
       "title": "alif-urdu-05-100m",
       "url": "https://huggingface.co/Mateenkhan1122/alif-urdu-05-100m",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Mateenkhan1122",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation"
+      },
       "title": "alif-urdu-06-100m",
       "url": "https://huggingface.co/Mateenkhan1122/alif-urdu-06-100m",
       "type": "model",
       "evidence": "Language and task Urdu",
       "date": "2026-12-26",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Mateenkhan1122",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation"
+      },
       "title": "alif-urdu-07-100m",
       "url": "https://huggingface.co/Mateenkhan1122/alif-urdu-07-100m",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Mateenkhan1122",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation"
+      },
       "title": "alif-urdu-08-100m",
       "url": "https://huggingface.co/Mateenkhan1122/alif-urdu-08-100m",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "MHkhan50",
+        "updated": "2026-12-24",
+        "pipeline": "text-generation",
+        "base_models": [
+          "finetune:google/byt5-small",
+          "google/byt5-small"
+        ]
+      },
       "title": "roman-urdu-byt5-small-spelling-normaliser",
       "url": "https://huggingface.co/MHkhan50/roman-urdu-byt5-small-spelling-normaliser",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-11",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "mradermacher",
+        "updated": "2026-12-23",
+        "library": "transformers",
+        "base_models": [
+          "hammad911/qwen2.5-0.5b-urdu-final-v3",
+          "quantized:hammad911/qwen2.5-0.5b-urdu-final-v3"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-final-v3-GGUF",
       "url": "https://huggingface.co/mradermacher/qwen2.5-0.5b-urdu-final-v3-GGUF",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-23",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "noorfatima4428",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-en-chat-cpt2",
       "url": "https://huggingface.co/noorfatima4428/qwen2.5-0.5b-urdu-en-chat-cpt2",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Privoid-ai",
+        "updated": "2026-12-23",
+        "pipeline": "sentence-similarity",
+        "library": "model2vec",
+        "base_models": [
+          "intfloat/multilingual-e5-small",
+          "quantized:intfloat/multilingual-e5-small"
+        ]
+      },
       "title": "Privoid-Potion-Urdu-8M",
       "url": "https://huggingface.co/Privoid-ai/Privoid-Potion-Urdu-8M",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-23",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "qmmughal",
+        "updated": "2026-12-26",
+        "pipeline": "translation"
+      },
       "title": "roman-urdu-transliterator",
       "url": "https://huggingface.co/qmmughal/roman-urdu-transliterator",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-24",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [
+        "Translation"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "qmmughal",
+        "updated": "2026-12-26",
+        "pipeline": "text-classification",
+        "library": "scikit-learn"
+      },
       "title": "urdu-author-attribution",
       "url": "https://huggingface.co/qmmughal/urdu-author-attribution",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-22",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "qmmughal",
+        "updated": "2026-12-26",
+        "pipeline": "text-classification",
+        "library": "transformers"
+      },
       "title": "urdu-author-transformer",
       "url": "https://huggingface.co/qmmughal/urdu-author-transformer",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-24",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "qmmughal",
+        "updated": "2026-12-26",
+        "library": "transformers"
+      },
       "title": "urdu-bpe-tokenizer",
       "url": "https://huggingface.co/qmmughal/urdu-bpe-tokenizer",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-22",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [
+        "Tokenization"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "qmmughal",
+        "updated": "2026-12-26",
+        "pipeline": "text-classification",
+        "library": "scikit-learn"
+      },
       "title": "urdu-etymology-classifier",
       "url": "https://huggingface.co/qmmughal/urdu-etymology-classifier",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-22",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "qmmughal",
+        "updated": "2026-12-26",
+        "pipeline": "text-classification",
+        "library": "sklearn"
+      },
       "title": "urdu-topic-classifier",
       "url": "https://huggingface.co/qmmughal/urdu-topic-classifier",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "saad5012",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt-sft",
       "url": "https://huggingface.co/saad5012/qwen2.5-0.5b-urdu-cpt-sft",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "cc-by-sa-4.0"
+      "license": "cc-by-sa-4.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "saadbinrauf",
+        "updated": "2026-12-25",
+        "pipeline": "text-classification",
+        "base_models": [
+          "FacebookAI/xlm-roberta-base",
+          "finetune:FacebookAI/xlm-roberta-base"
+        ]
+      },
       "title": "xlm-roberta-roman-urdu-sentiment",
       "url": "https://huggingface.co/saadbinrauf/xlm-roberta-roman-urdu-sentiment",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-22",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Sentiment analysis",
+        "Text classification",
+        "Language modeling"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Saadktk",
+        "updated": "2026-12-27",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt-sft",
       "url": "https://huggingface.co/Saadktk/qwen2.5-0.5b-urdu-cpt-sft",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Saadktk",
+        "updated": "2026-12-26",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt75-lora",
       "url": "https://huggingface.co/Saadktk/qwen2.5-0.5b-urdu-cpt75-lora",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Saadktk",
+        "updated": "2026-12-27",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-sft-direct",
       "url": "https://huggingface.co/Saadktk/qwen2.5-0.5b-urdu-sft-direct",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "salarkhannn",
+        "updated": "2026-12-28",
+        "pipeline": "text-generation",
+        "library": "peft",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "Guftagu-Qwen2.5-0.5B-Urdu-English",
       "url": "https://huggingface.co/salarkhannn/Guftagu-Qwen2.5-0.5B-Urdu-English",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-21",
-      "license": null
+      "license": null,
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "shace",
+        "updated": "2026-12-25",
+        "pipeline": "text-classification",
+        "library": "transformers",
+        "base_models": [
+          "FacebookAI/xlm-roberta-base",
+          "finetune:FacebookAI/xlm-roberta-base"
+        ]
+      },
       "title": "urdu-news-classifier",
       "url": "https://huggingface.co/shace/urdu-news-classifier",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-25",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "tuahashaikh",
+        "updated": "2026-12-24",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt",
       "url": "https://huggingface.co/tuahashaikh/qwen2.5-0.5b-urdu-cpt",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-23",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "tuahashaikh",
+        "updated": "2026-12-24",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-en-chat",
       "url": "https://huggingface.co/tuahashaikh/qwen2.5-0.5b-urdu-en-chat",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-23",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "tuahashaikh",
+        "updated": "2026-12-24",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-en-sft-direct",
       "url": "https://huggingface.co/tuahashaikh/qwen2.5-0.5b-urdu-en-sft-direct",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-23",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "tufanalkhuruj",
+        "updated": "2026-12-24",
+        "pipeline": "text-classification",
+        "base_models": [
+          "FacebookAI/xlm-roberta-base",
+          "finetune:FacebookAI/xlm-roberta-base"
+        ]
+      },
       "title": "roman-urdu-sentiment-xlmr",
       "url": "https://huggingface.co/tufanalkhuruj/roman-urdu-sentiment-xlmr",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-23",
-      "license": "mit"
+      "license": "mit",
+      "tasks": [
+        "Sentiment analysis",
+        "Text classification"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "umairhassan02",
+        "updated": "2026-12-28",
+        "pipeline": "zero-shot-image-classification",
+        "library": "transformers",
+        "base_models": [
+          "facebook/metaclip-2-worldwide-huge-quickgelu",
+          "finetune:facebook/metaclip-2-worldwide-huge-quickgelu"
+        ]
+      },
       "title": "metaclip-2-worldwide-huge-quickgelu-coco-urdu",
       "url": "https://huggingface.co/umairhassan02/metaclip-2-worldwide-huge-quickgelu-coco-urdu",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "cc-by-nc-4.0"
+      "license": "cc-by-nc-4.0",
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "umairhassan02",
+        "updated": "2026-12-28",
+        "pipeline": "zero-shot-image-classification",
+        "library": "transformers",
+        "base_models": [
+          "finetune:google/siglip2-base-patch16-224",
+          "google/siglip2-base-patch16-224"
+        ]
+      },
       "title": "siglip2-base-patch16-224-coco-urdu",
       "url": "https://huggingface.co/umairhassan02/siglip2-base-patch16-224-coco-urdu",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "umairhassan02",
+        "updated": "2026-12-28",
+        "pipeline": "zero-shot-image-classification",
+        "library": "transformers",
+        "base_models": [
+          "finetune:google/siglip2-so400m-patch14-384",
+          "google/siglip2-so400m-patch14-384"
+        ]
+      },
       "title": "siglip2-so400m-patch14-384-coco-urdu",
       "url": "https://huggingface.co/umairhassan02/siglip2-so400m-patch14-384-coco-urdu",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text classification"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Usman-Javaid1234",
+        "updated": "2026-12-26",
+        "pipeline": "text-generation",
+        "library": "peft",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt-lora",
       "url": "https://huggingface.co/Usman-Javaid1234/qwen2.5-0.5b-urdu-cpt-lora",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Usman-Javaid1234",
+        "updated": "2026-12-26",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-instruct",
       "url": "https://huggingface.co/Usman-Javaid1234/qwen2.5-0.5b-urdu-instruct",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Usman-Javaid1234",
+        "updated": "2026-12-26",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-sft-only",
       "url": "https://huggingface.co/Usman-Javaid1234/qwen2.5-0.5b-urdu-sft-only",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-26",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "WasifMehmood",
+        "updated": "2026-12-28",
+        "pipeline": "text-ranking",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen3-Reranker-0.6B",
+          "adapter:Qwen/Qwen3-Reranker-0.6B"
+        ]
+      },
       "title": "qwen3-roman-urdu-reranker",
       "url": "https://huggingface.co/WasifMehmood/qwen3-roman-urdu-reranker",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-28",
-      "license": null
+      "license": null,
+      "tasks": [],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "zafar205",
+        "updated": "2026-12-28",
+        "pipeline": "automatic-speech-recognition",
+        "library": "onnx"
+      },
       "title": "tiny-urdu-asr",
       "url": "https://huggingface.co/zafar205/tiny-urdu-asr",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-28",
-      "license": "cc-by-nc-4.0"
+      "license": "cc-by-nc-4.0",
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "zakriya50",
+        "updated": "2026-12-25",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-english-cpt-sft",
       "url": "https://huggingface.co/zakriya50/qwen2.5-0.5b-urdu-english-cpt-sft",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-25",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Zaynab-Shahid",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "finetune:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt",
       "url": "https://huggingface.co/Zaynab-Shahid/qwen2.5-0.5b-urdu-cpt",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "cc-by-nc-sa-3.0"
+      "license": "cc-by-nc-sa-3.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Zaynab-Shahid",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "peft",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt-ur70-en30",
       "url": "https://huggingface.co/Zaynab-Shahid/qwen2.5-0.5b-urdu-cpt-ur70-en30",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "cc-by-nc-sa-3.0"
+      "license": "cc-by-nc-sa-3.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Zaynab-Shahid",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "peft",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt-ur80-en20",
       "url": "https://huggingface.co/Zaynab-Shahid/qwen2.5-0.5b-urdu-cpt-ur80-en20",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "cc-by-nc-sa-3.0"
+      "license": "cc-by-nc-sa-3.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "Zaynab-Shahid",
+        "updated": "2026-12-27",
+        "pipeline": "text-generation",
+        "library": "peft",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-cpt-ur90-en10",
       "url": "https://huggingface.co/Zaynab-Shahid/qwen2.5-0.5b-urdu-cpt-ur90-en10",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-27",
-      "license": "cc-by-nc-sa-3.0"
+      "license": "cc-by-nc-sa-3.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     },
     {
+      "metadata": {
+        "checked": "2026-12-29",
+        "provider": "Hugging Face",
+        "owner": "ZaynIkhlaq",
+        "updated": "2026-12-23",
+        "pipeline": "text-generation",
+        "library": "transformers",
+        "base_models": [
+          "Qwen/Qwen2.5-0.5B",
+          "adapter:Qwen/Qwen2.5-0.5B"
+        ]
+      },
       "title": "qwen2.5-0.5b-urdu-english",
       "url": "https://huggingface.co/ZaynIkhlaq/qwen2.5-0.5b-urdu-english",
       "type": "model",
       "evidence": "Publisher language tag ur",
       "date": "2026-12-23",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "tasks": [
+        "Text generation"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
     }
   ]
 }
