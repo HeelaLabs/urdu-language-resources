@@ -1,18 +1,18 @@
 {
   "language": "urdu",
-  "count": 260,
+  "count": 272,
   "coverage": {
-    "license": 139,
-    "date": 258,
-    "tasks": 144,
-    "scripts": 38,
-    "publisher_metadata": 260,
+    "license": 145,
+    "date": 270,
+    "tasks": 151,
+    "scripts": 42,
+    "publisher_metadata": 272,
     "matching_paper_titles": 0
   },
   "resources": [
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Azam Beg",
@@ -40,7 +40,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Mirza Baber Baig",
@@ -66,7 +66,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Romila Aziz",
@@ -92,7 +92,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Mohammad Khalid Pandit",
@@ -118,7 +118,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Ali Daud",
@@ -145,7 +145,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Abdul Jabbar",
@@ -173,7 +173,35 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
+        "provider": "Crossref",
+        "authors": [
+          "Nimra Zaheer",
+          "Obaid Ullah Ahmad",
+          "Mudassir Shabbir",
+          "Agha Ali Raza"
+        ],
+        "doi": "10.1007/s10579-022-09610-7",
+        "venue": "Language Resources and Evaluation",
+        "publisher": "Springer Science and Business Media LLC",
+        "publication_type": "journal-article"
+      },
+      "title": "Speech emotion recognition for the Urdu language",
+      "url": "https://doi.org/10.1007/s10579-022-09610-7",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Urdu",
+      "date": "2022-08-13",
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "doi.org"
+    },
+    {
+      "metadata": {
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Samreen Kazi",
@@ -199,7 +227,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Ali Nawaz",
@@ -229,7 +257,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "T. Grahame Bailey"
@@ -254,7 +282,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Jawad Shafi",
@@ -282,7 +310,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Muhammad Pervez Akhter",
@@ -313,7 +341,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Muhammad Kamran Malik",
@@ -340,7 +368,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Zarmeen Nasim",
@@ -367,7 +395,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Asma Naseer",
@@ -395,7 +423,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Waqas Anwar",
@@ -422,7 +450,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "H. Kabir"
@@ -449,7 +477,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Zia Ul Rehman",
@@ -478,7 +506,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Nuzhat Khan",
@@ -506,7 +534,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Sanskriti Agarwal",
@@ -533,7 +561,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "M. Kashif Shaikh",
@@ -563,7 +591,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Maninder Maan",
@@ -590,7 +618,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "H. U. Weitbrecht Station."
@@ -615,7 +643,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Mehreen Alam",
@@ -643,7 +671,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "J. Malik"
@@ -668,7 +696,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Maaz Amjad",
@@ -698,7 +726,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Arslan Ali",
@@ -726,7 +754,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Muhammad Farooq",
@@ -756,7 +784,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Hans R. Dua"
@@ -781,7 +809,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "doi": "10.1515/9783112208687-014",
         "venue": "Sir Sayyid Ahmad Khan and the Muslim Cause in British India",
@@ -803,7 +831,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Muhammad Farmal Khan",
@@ -831,7 +859,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Sharfa Maryam",
@@ -857,7 +885,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "David J. Matthews"
@@ -882,7 +910,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Kahkashan Qaisar",
@@ -908,7 +936,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Muhammad Naeem Ul Hassan",
@@ -936,7 +964,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "National Cancer Institute"
@@ -993,7 +1021,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Ihsan Ullah Khan",
@@ -1026,7 +1054,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Muhammad Waseem"
@@ -1051,7 +1079,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Faiza Mushtaq",
@@ -1078,7 +1106,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Arian Hopf"
@@ -1103,7 +1131,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Nile Green"
@@ -1128,7 +1156,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Shobna Nijhawan"
@@ -1153,7 +1181,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "doi": "10.47205/makhz.2022(3-ii)14",
         "venue": "Makhz",
@@ -1175,7 +1203,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Dr khizra Tabassam",
@@ -1203,7 +1231,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Fouzia Khan",
@@ -1230,7 +1258,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Dr. Jan Nisar Moin"
@@ -1255,7 +1283,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Hafiz M. Dilmeer",
@@ -1281,7 +1309,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "doi": "10.7717/peerj-cs.1004/fig-5",
         "publisher": "PeerJ",
@@ -1303,7 +1331,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Crossref",
         "authors": [
           "Nazish Asad",
@@ -1355,7 +1383,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "alikhanloodhe",
         "description": "Bilingual Urdu–English assistant built from Qwen2.5-0.5B: 8k-token Urdu tokenizer extension, continual pre-training with 25% English replay, and ChatML instruction tuning. Includes evaluation (bits per byte, LLM-as-a-Judge), ablations and a Gradio demo.",
@@ -1431,7 +1459,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "Asadullahqadir-1",
         "description": "Tools for Urdu and Roman Urdu text: cleaning, spelling, transliteration, numbers and search",
@@ -1453,7 +1481,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "asimcreative",
         "description": "Urdu translation and RTL stylesheet for Shopify Dawn themes",
@@ -1487,7 +1515,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "asimcreative",
         "description": "Urdu content writing and translation agent skills, with Roman Urdu",
@@ -1504,7 +1532,7 @@
           "pakistan",
           "proofreading"
         ],
-        "updated": "2026-12-30"
+        "updated": "2026-12-31"
       },
       "title": "urdu-content-skills",
       "url": "https://github.com/asimcreative/urdu-content-skills",
@@ -1519,14 +1547,14 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-29",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "ayesha07688-dev",
         "programming_language": "Python",
         "topics": [
           "chatbot"
         ],
-        "updated": "2026-12-27"
+        "updated": "2026-12-31"
       },
       "title": "urdu-chatbot",
       "url": "https://github.com/ayesha07688-dev/urdu-chatbot",
@@ -1545,7 +1573,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "AyyanSheikh-tech",
         "programming_language": "Jupyter Notebook",
@@ -1563,6 +1591,30 @@
       "scripts": [
         "Roman"
       ],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
+    },
+    {
+      "metadata": {
+        "checked": "2026-12-31",
+        "provider": "GitHub",
+        "owner": "azheraly",
+        "description": "This project aims to develop and evaluate the first reasoning-optimized Urdu Large Language Model (LLM). The project investigates whether reasoning performance in Urdu can be significantly improved through a structured three-stage training pipeline:",
+        "programming_language": "Jupyter Notebook",
+        "updated": "2026-12-30"
+      },
+      "title": "Riazi-8B-First-Urdu-Reasoning-Large-Language-Model",
+      "url": "https://github.com/azheraly/Riazi-8B-First-Urdu-Reasoning-Large-Language-Model",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Urdu",
+      "date": "2026-02-15",
+      "license": null,
+      "tasks": [
+        "Language modeling"
+      ],
+      "scripts": [],
       "quality_flags": [
         "license missing"
       ],
@@ -1759,6 +1811,30 @@
     },
     {
       "metadata": {
+        "checked": "2026-12-31",
+        "provider": "GitHub",
+        "owner": "defnotsalman",
+        "description": "WER/CER scoring toolkit for Urdu and Roman Urdu speech recognition, with normalization for Arabic/Urdu letter forms and diacritics",
+        "programming_language": "Python",
+        "updated": "2026-12-30"
+      },
+      "title": "urdu-asr-eval",
+      "url": "https://github.com/defnotsalman/urdu-asr-eval",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Urdu",
+      "date": "2026-12-30",
+      "license": null,
+      "tasks": [
+        "Speech recognition"
+      ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
+    },
+    {
+      "metadata": {
         "checked": "2026-12-30",
         "provider": "GitHub",
         "owner": "dextar47",
@@ -1804,7 +1880,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "FAZII-2",
         "description": "Implementation of a BPE tokenizer and Mini-GPT for English and Urdu using PyTorch.",
@@ -1863,7 +1939,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "hammadihsan132-cyber",
         "programming_language": "Python",
@@ -1889,7 +1965,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "hamzasikhani094-del",
         "description": "Urdu Sentiment Analysis using Machine Learning and Python",
@@ -1945,7 +2021,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "HassanNizami",
         "description": "Hardware-friendly Urdu OCR pipeline: UTRNet fine-tune + CTC beam/char-LM decoding (7.24 CER / 25.57 WER on UNB 829, research use)",
@@ -1979,7 +2055,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "HuMzAHCodes",
         "programming_language": "Python",
@@ -2002,7 +2078,52 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
+        "provider": "GitHub",
+        "owner": "iftikharali0440",
+        "description": "Benchmark, Roman Urdu lexicon, code and results for cross-lingual potato disease retrieval in English, Urdu and Roman Urdu",
+        "programming_language": "Jupyter Notebook",
+        "updated": "2026-12-31"
+      },
+      "title": "urdu-potato-qa",
+      "url": "https://github.com/iftikharali0440/urdu-potato-qa",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Urdu",
+      "date": "2026-12-30",
+      "license": "MIT",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "github.com"
+    },
+    {
+      "metadata": {
+        "checked": "2026-12-31",
+        "provider": "GitHub",
+        "owner": "Ihsan4822",
+        "description": "Roman Urdu script ko voice model ke liye tayyar karta hai, pronunciation rules, numbers Urdu lafz me, lambi aa, phonetic English",
+        "updated": "2026-12-31"
+      },
+      "title": "roman-urdu-tts-preprocessor",
+      "url": "https://github.com/Ihsan4822/roman-urdu-tts-preprocessor",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Urdu",
+      "date": "2026-12-31",
+      "license": null,
+      "tasks": [
+        "Speech synthesis"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
+    },
+    {
+      "metadata": {
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "imgul",
         "programming_language": "JavaScript",
@@ -2017,6 +2138,28 @@
       "tasks": [
         "Writing systems"
       ],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
+    },
+    {
+      "metadata": {
+        "checked": "2026-12-31",
+        "provider": "GitHub",
+        "owner": "Kamran-Ahmad-tech",
+        "description": "Write Urdu in the air with your finger and hear it spoken. A real-time computer vision app that tracks the fingertip with MediaPipe, recognizes letters with a PyTorch CNN trained from scratch on a self-recorded dataset, and joins them into spoken Urdu sentences.",
+        "programming_language": "Python",
+        "updated": "2026-12-30"
+      },
+      "title": "urdu-air-writing",
+      "url": "https://github.com/Kamran-Ahmad-tech/urdu-air-writing",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Urdu",
+      "date": "2026-12-30",
+      "license": null,
+      "tasks": [],
       "scripts": [],
       "quality_flags": [
         "license missing"
@@ -2049,6 +2192,27 @@
     },
     {
       "metadata": {
+        "checked": "2026-12-31",
+        "provider": "GitHub",
+        "owner": "malikusman266436-wq",
+        "description": "The Urdu Emotion Detection System from Text is a machine learning project designed to identify emotions in Urdu text. The system analyzes Urdu sentences and classifies them into different emotion categories, such as happiness, sadness, anger, fear, and surprise.",
+        "updated": "2026-12-31"
+      },
+      "title": "Project-Proposal-Title-Urdu-Emotion-Dection-System-From-Text",
+      "url": "https://github.com/malikusman266436-wq/Project-Proposal-Title-Urdu-Emotion-Dection-System-From-Text",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Urdu",
+      "date": "2026-10-27",
+      "license": null,
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [
+        "license missing"
+      ],
+      "source": "github.com"
+    },
+    {
+      "metadata": {
         "checked": "2026-12-29",
         "provider": "GitHub",
         "owner": "mohid-mughal",
@@ -2071,7 +2235,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "MuhammadTaha305",
         "programming_language": "Python",
@@ -2092,7 +2256,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "myrmdk",
         "updated": "2026-12-30"
@@ -2110,6 +2274,28 @@
       "quality_flags": [
         "license missing"
       ],
+      "source": "github.com"
+    },
+    {
+      "metadata": {
+        "checked": "2026-12-31",
+        "provider": "GitHub",
+        "owner": "pauldeggington",
+        "updated": "2026-12-31"
+      },
+      "title": "roman-urdu-keyboard-models",
+      "url": "https://github.com/pauldeggington/roman-urdu-keyboard-models",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Urdu",
+      "date": "2026-11-21",
+      "license": "Apache-2.0",
+      "tasks": [
+        "Writing systems"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
       "source": "github.com"
     },
     {
@@ -2172,12 +2358,12 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "RanaZaid26194",
         "description": "Per-item reliability of Urdu LLM evaluation across Perso-Arabic and Roman orthography",
         "programming_language": "Python",
-        "updated": "2026-12-30"
+        "updated": "2026-12-31"
       },
       "title": "urdu-script-reliability",
       "url": "https://github.com/RanaZaid26194/urdu-script-reliability",
@@ -2190,6 +2376,33 @@
       "quality_flags": [
         "license missing"
       ],
+      "source": "github.com"
+    },
+    {
+      "metadata": {
+        "checked": "2026-12-31",
+        "provider": "GitHub",
+        "owner": "RazaOlakh",
+        "description": "Urdu + English voice dictation for Android. Offline Whisper, optional Groq, a floating bubble and your existing keyboard.",
+        "programming_language": "Java",
+        "topics": [
+          "android",
+          "dictation",
+          "speech-to-text",
+          "urdu",
+          "whisper"
+        ],
+        "updated": "2026-12-31"
+      },
+      "title": "bolo-urdu",
+      "url": "https://github.com/RazaOlakh/bolo-urdu",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Urdu",
+      "date": "2026-12-30",
+      "license": "MIT",
+      "tasks": [],
+      "scripts": [],
+      "quality_flags": [],
       "source": "github.com"
     },
     {
@@ -2242,7 +2455,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "samanashfaq05",
         "programming_language": "Python",
@@ -2265,7 +2478,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "Sameer-Khan100",
         "updated": "2026-12-29"
@@ -2285,7 +2498,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "shahabk10",
         "description": "Multilingual ML voice order assistant for Pakistani grocery shops — English, Urdu, Pashto, Sindhi, Saraiki",
@@ -2315,7 +2528,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "shahzadhaneef65-lab",
         "description": "# Urdu AI Text Detection An AI-powered system that detects human-written and AI-generated Urdu text using XLM-RoBERTa. ## Project Presentation Video Watch our complete project presentation: [Click Here to Watch the Project Video](PASTE_YOUR_YOUTUBE_VIDEO_LINK_HERE) ## Technologies Used - Python -https://youtu.be/6ebhea",
@@ -2336,7 +2549,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "shahzadhaneef65-lab",
         "description": "An AI-powered Urdu Text Detection system using XLM-RoBERTa and Natural Language Processing (NLP) to classify Urdu text as Human-written or AI-generated. Developed using Python, PyTorch, Hugging Face Transformers, and Google Colab.",
@@ -2357,7 +2570,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "Sidra-Malik44",
         "programming_language": "Jupyter Notebook",
@@ -2380,7 +2593,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "swatiXO",
         "description": "QLoRA fine-tuning of Llama 3.1 8B for Urdu quizzes, with dataset checks and format evaluation",
@@ -2486,7 +2699,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "wrafique007",
         "description": "This repository contains code to fine tune whisper on Urdu dataset to improve its transcription",
@@ -2510,7 +2723,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "yallaludopk0001-ship-it",
         "description": "A professional Android Urdu keyboard with English support, custom themes, smart word suggestions, voice typing and advanced typing features. Built using Java and XML.",
@@ -2534,7 +2747,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "yasinULLAH",
         "description": "A bilingual Urdu-English sentence-level corpus of Islamic fiqh: 221,900 entries from 620 classical and contemporary Urdu fiqh books (Qamoos-ul-Fiqah, Fatawa Darul Uloom Deoband, Aap Kay Masail...), each linked to its source PDF page. Free for the ummah under CC-BY 4.0.",
@@ -2568,7 +2781,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "GitHub",
         "owner": "zeeofficial01",
         "description": "English-to-Urdu Neural Machine Translation using Seq2Seq LSTM with Bahdanau Attention",
@@ -2590,7 +2803,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "12Danish",
         "updated": "2026-12-28",
@@ -2616,7 +2829,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "AhmedIbrahim491",
         "updated": "2026-12-23",
@@ -2642,7 +2855,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "AhmedIbrahim491",
         "updated": "2026-12-26",
@@ -2668,7 +2881,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "AhmedIbrahim491",
         "updated": "2026-12-27",
@@ -2694,7 +2907,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "AhmedIbrahim491",
         "updated": "2026-12-27",
@@ -2720,7 +2933,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "ahsanriaz8000",
         "updated": "2026-12-27",
@@ -2744,7 +2957,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "akhtargharsheen",
         "updated": "2026-12-24",
@@ -2774,7 +2987,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "akhtargharsheen",
         "updated": "2026-12-24",
@@ -2804,7 +3017,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "alikhanlodhi",
         "updated": "2026-12-27",
@@ -2830,7 +3043,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "alikhanlodhi",
         "updated": "2026-12-27",
@@ -2856,7 +3069,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "alikhanlodhi",
         "updated": "2026-12-27",
@@ -2882,7 +3095,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "alyanmemon",
         "updated": "2026-12-27",
@@ -2904,7 +3117,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "asjad2401",
         "updated": "2026-12-27",
@@ -2952,7 +3165,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "asmaimran",
         "updated": "2026-12-25",
@@ -2978,7 +3191,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "asmaimran",
         "updated": "2026-12-25",
@@ -3030,7 +3243,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "bilalrana351",
         "updated": "2026-12-27",
@@ -3056,7 +3269,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "bowserrx",
         "updated": "2026-12-27",
@@ -3082,7 +3295,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "bowserrx",
         "updated": "2026-12-27",
@@ -3105,7 +3318,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "CaptainAlpha04",
         "updated": "2026-12-26",
@@ -3130,7 +3343,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "CaptainAlpha04",
         "updated": "2026-12-24",
@@ -3155,7 +3368,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "cosmichackerx",
         "updated": "2026-12-30",
@@ -3183,7 +3396,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "8miles088",
         "updated": "2026-10-11",
@@ -3207,7 +3420,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "abdullah090809",
         "updated": "2026-12-07"
@@ -3229,7 +3442,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "abdullah090809",
         "updated": "2026-12-11"
@@ -3251,7 +3464,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "abdullah090809",
         "updated": "2026-12-15"
@@ -3273,7 +3486,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "abdullah090809",
         "updated": "2026-11-30"
@@ -3295,7 +3508,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Abdullah17",
         "updated": "2026-09-30",
@@ -3322,7 +3535,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "abdullaharoon",
         "updated": "2026-09-30",
@@ -3354,7 +3567,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "abdullahnaeem1234",
         "updated": "2026-12-21",
@@ -3387,7 +3600,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "abdulrauf5121",
         "updated": "2026-11-04",
@@ -3418,7 +3631,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "ahmadrrrtx",
         "updated": "2026-11-14",
@@ -3452,7 +3665,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "aliJafar",
         "updated": "2026-12-20",
@@ -3485,7 +3698,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "awaisjatoi678",
         "updated": "2026-10-09",
@@ -3517,7 +3730,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Azizkhan22",
         "updated": "2026-12-13",
@@ -3552,7 +3765,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Cauchemardevie",
         "updated": "2026-10-09",
@@ -3582,7 +3795,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "cosmichackerx",
         "updated": "2026-12-28",
@@ -3615,7 +3828,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Daniyal643",
         "updated": "2026-11-30",
@@ -3644,7 +3857,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Diksha-xvg",
         "updated": "2026-12-29",
@@ -3667,7 +3880,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "dronefreak",
         "updated": "2026-12-23",
@@ -3701,7 +3914,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "EmanAslam221522",
         "updated": "2026-10-05",
@@ -3730,7 +3943,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "fareedmughal",
         "updated": "2026-10-18",
@@ -3754,7 +3967,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "ffatty",
         "updated": "2026-12-20",
@@ -3785,7 +3998,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "humair025",
         "updated": "2025-11-17",
@@ -3818,7 +4031,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "imtiyaz517",
         "updated": "2026-10-04",
@@ -3847,7 +4060,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "junaid008",
         "updated": "2026-12-09",
@@ -3881,7 +4094,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "junaid008",
         "updated": "2026-12-09",
@@ -3915,7 +4128,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "junaid008",
         "updated": "2026-12-09",
@@ -3947,7 +4160,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "LaibaRiaz56",
         "updated": "2026-12-26"
@@ -3969,7 +4182,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Loudness-ai",
         "updated": "2026-10-20",
@@ -3999,7 +4212,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "mahwizzzz",
         "updated": "2026-10-02",
@@ -4025,7 +4238,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "mahwizzzz",
         "updated": "2026-10-28",
@@ -4059,7 +4272,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "masoodd",
         "updated": "2026-12-09",
@@ -4094,7 +4307,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "masoodd",
         "updated": "2026-10-05",
@@ -4126,7 +4339,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Mateenkhan1122",
         "updated": "2026-12-29",
@@ -4147,7 +4360,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "meetkai",
         "updated": "2026-11-23",
@@ -4180,7 +4393,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "mgks",
         "updated": "2026-12-11",
@@ -4210,7 +4423,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "MHkhan50",
         "updated": "2026-12-24",
@@ -4243,7 +4456,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "MHkhan50",
         "updated": "2026-12-24",
@@ -4277,7 +4490,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "MHkhan50",
         "updated": "2026-12-24",
@@ -4310,7 +4523,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "MHkhan50",
         "updated": "2026-12-24",
@@ -4339,7 +4552,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "MImranDogar",
         "updated": "2026-10-22",
@@ -4372,7 +4585,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "mishwani7",
         "updated": "2026-11-27",
@@ -4404,7 +4617,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Momina-Muzafar",
         "updated": "2026-10-02",
@@ -4437,7 +4650,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "nassimjp",
         "updated": "2026-12-13",
@@ -4468,7 +4681,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "nassimjp",
         "updated": "2026-11-23",
@@ -4500,7 +4713,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "nataqaliseo",
         "updated": "2026-12-19",
@@ -4531,7 +4744,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "qmmughal",
         "updated": "2026-12-26",
@@ -4564,7 +4777,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "qmmughal",
         "updated": "2026-12-28",
@@ -4597,7 +4810,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "qmmughal",
         "updated": "2026-12-26",
@@ -4632,7 +4845,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "qmmughal",
         "updated": "2026-12-26",
@@ -4664,7 +4877,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "qmmughal",
         "updated": "2026-12-26",
@@ -4695,7 +4908,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "qmmughal",
         "updated": "2026-12-26",
@@ -4728,7 +4941,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "rehanabrar777",
         "updated": "2026-11-26",
@@ -4760,7 +4973,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "safiaa02",
         "updated": "2026-10-22"
@@ -4778,7 +4991,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "shammadahmed",
         "updated": "2026-12-14",
@@ -4801,7 +5014,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "sohebkh13",
         "updated": "2026-10-16",
@@ -4837,7 +5050,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Speech-itu",
         "updated": "2026-12-03",
@@ -4867,7 +5080,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "SpeechDataAI",
         "updated": "2026-12-24",
@@ -4894,7 +5107,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Tajwer",
         "updated": "2026-10-09",
@@ -4927,7 +5140,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "umairhassan02",
         "updated": "2026-12-28",
@@ -4959,7 +5172,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "umairhassan02",
         "updated": "2026-10-03",
@@ -4992,7 +5205,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "vettedlance",
         "updated": "2026-10-16",
@@ -5026,7 +5239,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "wbayg",
         "updated": "2026-11-28",
@@ -5059,7 +5272,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Y0usaf22",
         "updated": "2026-12-17",
@@ -5089,7 +5302,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "zaltahir",
         "updated": "2026-11-23",
@@ -5121,7 +5334,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "zaltahir",
         "updated": "2026-11-24",
@@ -5154,7 +5367,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Zeeshan-09",
         "updated": "2026-12-16",
@@ -5177,7 +5390,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "dawud-khan",
         "updated": "2026-12-27",
@@ -5202,7 +5415,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Esha2006",
         "updated": "2026-12-27",
@@ -5227,10 +5440,10 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "farahadeeba",
-        "updated": "2026-12-27",
+        "updated": "2026-12-30",
         "pipeline": "text-generation",
         "library": "peft",
         "base_models": [
@@ -5254,7 +5467,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "faseeh45345",
         "updated": "2026-12-28",
@@ -5279,7 +5492,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Hami23",
         "updated": "2026-12-23",
@@ -5333,7 +5546,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "has-niz",
         "updated": "2026-12-30",
@@ -5355,7 +5568,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "hassan2aamir",
         "updated": "2026-12-28",
@@ -5381,7 +5594,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "hassan2aamir",
         "updated": "2026-12-28",
@@ -5404,7 +5617,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "hassan2aamir",
         "updated": "2026-12-28",
@@ -5493,7 +5706,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "junaidalam1177",
         "updated": "2026-12-28",
@@ -5521,7 +5734,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "junaidalam1177",
         "updated": "2026-12-28",
@@ -5549,7 +5762,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "junaidalam1177",
         "updated": "2026-12-28",
@@ -5603,7 +5816,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "LaibaRiaz56",
         "updated": "2026-12-27",
@@ -5629,7 +5842,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "LaibaRiaz56",
         "updated": "2026-12-27",
@@ -5685,7 +5898,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "loay",
         "updated": "2026-12-26",
@@ -5707,7 +5920,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "loay",
         "updated": "2026-12-26",
@@ -5729,7 +5942,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "m-faizananwar",
         "updated": "2026-12-24",
@@ -5755,7 +5968,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "m-faizananwar",
         "updated": "2026-12-24",
@@ -5781,7 +5994,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "m-faizananwar",
         "updated": "2026-12-24",
@@ -5807,7 +6020,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "m-faizananwar",
         "updated": "2026-12-24",
@@ -5833,7 +6046,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "m-faizananwar",
         "updated": "2026-12-28",
@@ -5859,7 +6072,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Mateenkhan1122",
         "updated": "2026-12-27",
@@ -5880,7 +6093,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Mateenkhan1122",
         "updated": "2026-12-27",
@@ -5901,7 +6114,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Mateenkhan1122",
         "updated": "2026-12-27",
@@ -5922,7 +6135,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Mateenkhan1122",
         "updated": "2026-12-27",
@@ -5943,7 +6156,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Mateenkhan1122",
         "updated": "2026-12-27",
@@ -5964,7 +6177,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Mateenkhan1122",
         "updated": "2026-12-27",
@@ -5985,7 +6198,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Mateenkhan1122",
         "updated": "2026-12-27",
@@ -6006,7 +6219,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Mateenkhan1122",
         "updated": "2026-12-27",
@@ -6027,7 +6240,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "MHkhan50",
         "updated": "2026-12-24",
@@ -6079,7 +6292,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "noorfatima4428",
         "updated": "2026-12-27",
@@ -6107,7 +6320,29 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
+        "provider": "Hugging Face",
+        "owner": "oddadmix",
+        "updated": "2026-12-31",
+        "pipeline": "text-to-speech",
+        "library": "pytorch"
+      },
+      "title": "tiny-voca-urdu-v2",
+      "url": "https://huggingface.co/oddadmix/tiny-voca-urdu-v2",
+      "type": "model",
+      "evidence": "Publisher language tag ur",
+      "date": "2026-12-31",
+      "license": "apache-2.0",
+      "tasks": [
+        "Speech synthesis"
+      ],
+      "scripts": [],
+      "quality_flags": [],
+      "source": "huggingface.co"
+    },
+    {
+      "metadata": {
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Privoid-ai",
         "updated": "2026-12-23",
@@ -6131,7 +6366,63 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
+        "provider": "Hugging Face",
+        "owner": "ProximaAI",
+        "updated": "2026-12-31",
+        "pipeline": "text-classification",
+        "base_models": [
+          "finetune:jhu-clsp/mmBERT-base",
+          "jhu-clsp/mmBERT-base"
+        ]
+      },
+      "title": "roman-urdu-sentiment-mmbert-rusad",
+      "url": "https://huggingface.co/ProximaAI/roman-urdu-sentiment-mmbert-rusad",
+      "type": "model",
+      "evidence": "Publisher language tag ur",
+      "date": "2026-12-31",
+      "license": "mit",
+      "tasks": [
+        "Sentiment analysis",
+        "Text classification"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
+    },
+    {
+      "metadata": {
+        "checked": "2026-12-31",
+        "provider": "Hugging Face",
+        "owner": "ProximaAI",
+        "updated": "2026-12-31",
+        "pipeline": "text-classification",
+        "base_models": [
+          "finetune:jhu-clsp/mmBERT-base",
+          "jhu-clsp/mmBERT-base"
+        ]
+      },
+      "title": "roman-urdu-sentiment-mmbert-uci20k",
+      "url": "https://huggingface.co/ProximaAI/roman-urdu-sentiment-mmbert-uci20k",
+      "type": "model",
+      "evidence": "Publisher language tag ur",
+      "date": "2026-12-31",
+      "license": "mit",
+      "tasks": [
+        "Sentiment analysis",
+        "Text classification"
+      ],
+      "scripts": [
+        "Roman"
+      ],
+      "quality_flags": [],
+      "source": "huggingface.co"
+    },
+    {
+      "metadata": {
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "qmmughal",
         "updated": "2026-12-26",
@@ -6154,7 +6445,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "qmmughal",
         "updated": "2026-12-26",
@@ -6176,7 +6467,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "qmmughal",
         "updated": "2026-12-26",
@@ -6198,7 +6489,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "qmmughal",
         "updated": "2026-12-26",
@@ -6219,7 +6510,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "qmmughal",
         "updated": "2026-12-26",
@@ -6241,7 +6532,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "qmmughal",
         "updated": "2026-12-26",
@@ -6263,7 +6554,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "saad5012",
         "updated": "2026-12-27",
@@ -6289,7 +6580,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "saad5012",
         "updated": "2026-12-27",
@@ -6311,7 +6602,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "saadbinrauf",
         "updated": "2026-12-25",
@@ -6342,7 +6633,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Saadktk",
         "updated": "2026-12-27",
@@ -6364,7 +6655,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Saadktk",
         "updated": "2026-12-26",
@@ -6386,7 +6677,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Saadktk",
         "updated": "2026-12-27",
@@ -6408,7 +6699,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "salarkhannn",
         "updated": "2026-12-28",
@@ -6436,7 +6727,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "shace",
         "updated": "2026-12-25",
@@ -6462,7 +6753,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Tabahi",
         "updated": "2026-12-29",
@@ -6481,7 +6772,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "tuahashaikh",
         "updated": "2026-12-24",
@@ -6507,7 +6798,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "tuahashaikh",
         "updated": "2026-12-24",
@@ -6533,7 +6824,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "tuahashaikh",
         "updated": "2026-12-24",
@@ -6559,7 +6850,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "tufanalkhuruj",
         "updated": "2026-12-24",
@@ -6587,7 +6878,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "umairhassan02",
         "updated": "2026-12-28",
@@ -6613,7 +6904,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "umairhassan02",
         "updated": "2026-12-28",
@@ -6639,7 +6930,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "umairhassan02",
         "updated": "2026-12-28",
@@ -6665,7 +6956,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Usman-Javaid1234",
         "updated": "2026-12-26",
@@ -6691,7 +6982,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Usman-Javaid1234",
         "updated": "2026-12-26",
@@ -6717,7 +7008,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Usman-Javaid1234",
         "updated": "2026-12-26",
@@ -6743,7 +7034,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "WasifMehmood",
         "updated": "2026-12-28",
@@ -6771,7 +7062,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "zafar205",
         "updated": "2026-12-28",
@@ -6793,7 +7084,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "zakriya50",
         "updated": "2026-12-25",
@@ -6819,7 +7110,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Zaynab-Shahid",
         "updated": "2026-12-27",
@@ -6845,7 +7136,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Zaynab-Shahid",
         "updated": "2026-12-27",
@@ -6871,7 +7162,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Zaynab-Shahid",
         "updated": "2026-12-27",
@@ -6897,7 +7188,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "Zaynab-Shahid",
         "updated": "2026-12-27",
@@ -6923,7 +7214,7 @@
     },
     {
       "metadata": {
-        "checked": "2026-12-30",
+        "checked": "2026-12-31",
         "provider": "Hugging Face",
         "owner": "ZaynIkhlaq",
         "updated": "2026-12-23",
